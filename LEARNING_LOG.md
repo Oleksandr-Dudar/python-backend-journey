@@ -18,6 +18,8 @@ A chronological record of my Python Backend learning journey.
 - Logical operators: `and`, `or`, `not`
 - Nested conditional statements
 - `while` loops and counters
+- `for` loops
+- `range()` with start, stop, and step
 
 ### Practical exercises completed
 
@@ -29,6 +31,7 @@ A chronological record of my Python Backend learning journey.
 6. Console login example with Admin and User roles.
 7. Multiplication table generated with a `while` loop.
 8. Number guessing game with hints and an attempt counter.
+9. Even numbers from 2 to 20 using `for` and `range()`.
 
 ### Tools used
 
@@ -46,9 +49,9 @@ A chronological record of my Python Backend learning journey.
 - A `while` loop needs an update to its counter to avoid running forever.
 - A value used in a `while` condition must be updated when another iteration is needed.
 - An attempt counter can track every guess, including the first one.
+- `range(start, stop, step)` generates a sequence and excludes the stop value.
 
 ### Next session
 
-- `for` loops
-- `range()`
+- More practice with `for` and `range()`
 - Introduction to lists
