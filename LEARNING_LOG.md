@@ -1,37 +1,51 @@
-# Python Backend Journey
+# Learning Log
 
-My journey to becoming a Python Backend Developer.
+A chronological record of my Python Backend learning journey.
 
-## Learning Progress
+## Session 01 — Python Fundamentals
 
-### Day 01 — Python Fundamentals
+**Status:** Completed
 
-**Topics learned:**
-- Variables and data types (`str`, `int`, `float`, `bool`)
-- Input and output (`input()`, `print()`)
-- Type conversion (`int()`)
-- Conditional statements (`if`, `elif`, `else`)
-- Logical operators (`and`, `or`, `not`)
-- Nested conditions
-- While loops
+### Topics studied
+
+- Variables and naming variables
+- Basic data types: `str`, `int`, `float`, `bool`
+- Console input and output: `input()`, `print()`
+- Type conversion with `int()`
 - Arithmetic operators
+- Comparisons: `==`, `!=`, `>`, `<`, `>=`, `<=`
+- Conditional statements: `if`, `elif`, `else`
+- Logical operators: `and`, `or`, `not`
+- Nested conditional statements
+- `while` loops and counters
 
-**Practical projects:**
-- Age calculator
-- Grade evaluation program
-- Age-based access control
-- Login system with Admin and User roles
-- Multiplication table using `while`
+### Practical exercises completed
 
-**Environment:**
+1. Developer profile using variables and basic data types.
+2. User greeting using `input()`.
+3. Age calculator that calculates the user's age in five years.
+4. Grade checker with four result ranges.
+5. Age-based access check with invalid-age validation.
+6. Console login example with Admin and User roles.
+7. Multiplication table generated with a `while` loop.
+
+### Tools used
+
 - Python 3.13.3
 - Git 2.54.0
 - Visual Studio Code 1.150.0
+- GitHub
 
-**Next topics:**
+### What I learned from debugging
+
+- `input()` returns a string, even when the user enters digits.
+- `int()` converts suitable numeric text into an integer.
+- `and` requires both conditions to be true; `or` requires at least one.
+- A missing comparison can make a condition behave differently than intended.
+- A `while` loop needs an update to its counter to avoid running forever.
+
+### Next session
+
 - `for` loops
 - `range()`
-- Lists (`list`)
-- Task Manager project
-
-Status: Completed
+- Introduction to lists
