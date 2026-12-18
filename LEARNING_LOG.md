@@ -28,6 +28,7 @@ A chronological record of my Python Backend learning journey.
 5. Age-based access check with invalid-age validation.
 6. Console login example with Admin and User roles.
 7. Multiplication table generated with a `while` loop.
+8. Number guessing game with hints and an attempt counter.
 
 ### Tools used
 
@@ -43,6 +44,8 @@ A chronological record of my Python Backend learning journey.
 - `and` requires both conditions to be true; `or` requires at least one.
 - A missing comparison can make a condition behave differently than intended.
 - A `while` loop needs an update to its counter to avoid running forever.
+- A value used in a `while` condition must be updated when another iteration is needed.
+- An attempt counter can track every guess, including the first one.
 
 ### Next session
 
