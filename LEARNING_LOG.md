@@ -32,6 +32,7 @@ A chronological record of my Python Backend learning journey.
 7. Multiplication table generated with a `while` loop.
 8. Number guessing game with hints and an attempt counter.
 9. Even numbers from 2 to 20 using `for` and `range()`.
+10. Multiplication table generated with a `for` loop.
 
 ### Tools used
 
@@ -50,8 +51,8 @@ A chronological record of my Python Backend learning journey.
 - A value used in a `while` condition must be updated when another iteration is needed.
 - An attempt counter can track every guess, including the first one.
 - `range(start, stop, step)` generates a sequence and excludes the stop value.
+- A `for` loop can repeat an operation over a fixed sequence of values.
 
 ### Next session
 
-- More practice with `for` and `range()`
 - Introduction to lists
