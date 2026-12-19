@@ -34,6 +34,7 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 - [x] Remove and capture items with `pop()`
 - [x] Sort and reverse lists
 - [x] Combine list operations in a practical program
+- [x] Preserve duplicate values when the task requires them
 
 ### Tuples
 
@@ -48,6 +49,7 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 - [x] Check membership and count elements
 - [x] Iterate over a set
 - [x] Set union, intersection, and difference
+- [x] Choose the correct set operation for a comparison goal
 
 ### Dictionaries
 
