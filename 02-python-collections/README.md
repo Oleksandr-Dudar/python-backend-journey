@@ -1,10 +1,10 @@
 # 02 — Python Collections
 
-**Status:** In progress
+**Status:** Completed
 
-This block introduces Python's four built-in collection types and teaches how to store, access, update, search, and process groups of values.
+This block introduced Python's four built-in collection types and covered how to store, access, update, search, and process groups of values.
 
-## Lists — core operations covered
+## Lists — covered
 
 - Creating lists
 - Zero-based indexing and negative indexes
@@ -17,8 +17,9 @@ This block introduces Python's four built-in collection types and teaches how to
 - Filtering items with an `if` condition
 - Sorting with `sort()`
 - Reversing order with `reverse()`
+- Preserving order and duplicate entries when required
 
-## Tuples — basic concepts and immutability covered
+## Tuples — covered
 
 - Ordered collections
 - Accessing elements by index
@@ -28,7 +29,7 @@ This block introduces Python's four built-in collection types and teaches how to
 
 Immutability was verified by attempting to reassign an element and observing the expected `TypeError`.
 
-## Sets — basic operations covered
+## Sets — covered
 
 - Unique values and automatic duplicate removal
 - Adding elements with `add()`
@@ -41,7 +42,7 @@ Immutability was verified by attempting to reassign an element and observing the
 - Finding shared values with `intersection()`
 - Finding values unique to one set with `difference()`
 
-## Dictionaries — introductory operations practiced
+## Dictionaries — covered
 
 - Storing data as key-value pairs
 - Reading values by key
@@ -51,13 +52,18 @@ Immutability was verified by attempting to reassign an element and observing the
 - Iterating over key-value pairs with `items()`
 - Counting entries with `len()`
 
-Exercise 20 introduced dictionary syntax with references. Exercise 21 tested these operations without a supplied code example; the learner independently wrote the dictionary updates, membership check, iteration, and count, and corrected an unpacking error after testing.
+Exercise 20 introduced dictionary syntax with references. Exercise 21 tested these operations without a supplied code example; the learner independently wrote dictionary updates, membership checks, iteration, and counting, and corrected an unpacking error after testing.
 
 ## Final checkpoint
 
-- Choose the right collection type for each part of a task.
-- Combine the four collection types in one small program.
-- Explain why each collection fits its role.
+The final practical combined all four collection types in one program:
+
+- `list` for a game library where order and duplicates matter
+- `dict` for a studio account with named fields
+- `tuple` for a fixed set of supported platforms
+- `set` for unique game tags
+
+The learner completed the code and explained the reasons for choosing each collection.
 
 ## Exercises
 
@@ -67,26 +73,27 @@ Exercise 20 introduced dictionary syntax with references. Exercise 21 tested the
 | 12 | `12_game_library.py` | Updating list elements and searching with `in` | Complete |
 | 13 | `13_game_filter.py` | Filtering list items with `for`, `if`, and `len()` | Complete |
 | 14 | `14_list_management.py` | Inserting, popping, sorting, and reversing list items | Complete |
-| 15 | `15_playlist_manager.py` | Combining list operations in one program | Complete |
+| 15 | `15_playlist_manager.py` | Combining list operations in one console program | Complete |
 | 16 | `16_tuple_immutability.py` | Tuple indexing, membership, iteration, and immutability | Complete |
 | 17 | `17_unique_game_library.py` | Unique values, add/remove, search, count, and iteration with a set | Complete |
 | 18 | `18_set_operations.py` | Union, intersection, difference, and combined set size | Complete |
 | 19 | `19_collection_challenge.py` | Choosing between list and set, processing account settings, and comparing libraries | Complete |
 | 20 | `20_account_manager.py` | First practice with dictionary creation, lookup, update, deletion, membership, iteration, and count | Complete with references |
 | 21 | `21_game_server_config.py` | Independent dictionary lookup, update, insertion, deletion, membership, iteration, and count | Complete independently |
+| 22 | `22_collections_final.py` | Choosing and combining list, tuple, set, and dictionary in one program | Complete |
 
-## Run an exercise
+## Run the final exercise
 
 From the repository root:
 
 ```powershell
-python .\02-python-collections\21_game_server_config.py
+python .\02-python-collections\22_collections_final.py
 ```
 
 ## Practice design
 
-Tasks should describe the required outcome without naming the exact Python methods or syntax, unless the goal is to teach a new method explicitly. This keeps later exercises focused on independent problem solving.
+Tasks describe the required outcome without naming the exact Python methods or syntax, unless the goal is to teach a new method explicitly. This keeps later exercises focused on independent problem solving.
 
-## Current learning checkpoint
+## Block conclusion
 
-The learner has completed core list operations, verified tuple immutability, practiced set operations, and demonstrated independent use of common dictionary operations. The only remaining step in this block is the final mixed-collection checkpoint.
+The learner can work with lists, tuples, sets, and dictionaries; explain their core differences; and choose a suitable collection based on requirements. Block 02 is complete.
