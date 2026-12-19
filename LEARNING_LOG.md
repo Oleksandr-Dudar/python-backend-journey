@@ -76,7 +76,7 @@ A chronological record of the Python Backend learning journey.
 - Checking whether a key exists
 - Iterating over key-value pairs with `items()`
 - Counting entries with `len()`
-- First account-manager exercise completed with syntax references; independent recall remains to be checked
+- Independent dictionary exercise completed after a guided introduction
 
 ### Practical exercises completed
 
@@ -90,6 +90,7 @@ A chronological record of the Python Backend learning journey.
 18. Game library comparison: combine two sets, find shared games, and identify games unique to the PC set.
 19. Collection challenge: independently choose a list to preserve duplicate games, process account settings as a collection, and use set comparison to find shared, combined, and one-sided game libraries.
 20. Account manager: first practical with a dictionary; read, update, add, delete, check a key, iterate over key-value pairs, and count entries. Completed with syntax references.
+21. Game server config: independently read, update, add, and delete dictionary entries; check key membership, iterate over all key-value pairs, and count entries. The learner corrected an unpacking error after testing the loop.
 
 ### Tools used
 
@@ -125,6 +126,7 @@ A chronological record of the Python Backend learning journey.
 - A collection can make it possible to process several related values with one loop instead of separate code for each value.
 - A dictionary stores values under named keys; use the actual boolean value `True` or `False`, not quoted strings, when a flag is required.
 - A non-empty string such as `"False"` is truthy; converting text with `bool()` does not parse the word as a boolean literal.
+- Iterating directly over dictionary keys and unpacking two loop variables causes an unpacking error; use the dictionary's key-value item pairs when both are needed.
 
 ### Next session
 
