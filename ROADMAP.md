@@ -33,7 +33,7 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 - [x] Insert items with `insert()`
 - [x] Remove and capture items with `pop()`
 - [x] Sort and reverse lists
-- [ ] Complete a short independent list review with edge cases
+- [x] Combine list operations in a practical program
 
 ### Other built-in collections
 
