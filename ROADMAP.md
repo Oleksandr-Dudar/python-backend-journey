@@ -30,7 +30,10 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 - [x] Check membership with `in`
 - [x] Iterate over a list
 - [x] Filter items with a condition
-- [ ] Practice more list operations and edge cases
+- [x] Insert items with `insert()`
+- [x] Remove and capture items with `pop()`
+- [x] Sort and reverse lists
+- [ ] Complete a short independent list review with edge cases
 
 ### Other built-in collections
 
