@@ -5,11 +5,11 @@ This file is the current snapshot of the Python Backend learning journey. It is 
 ## Current position
 
 - **Current block:** 02 — Python Collections
-- **Current subtopic:** Lists and tuple fundamentals covered; basic sets practiced
-- **Completed practical exercises:** 18
+- **Current subtopic:** Lists, tuples, and basic sets covered
+- **Completed practical exercises:** 19
 - **Next topics:** Dictionaries, then mixed-collection practice
 
-Exercises 16 and 17 are complete. Tuple immutability was verified through the expected `TypeError` when attempting item assignment.
+Exercises 16–19 are complete. Tuple immutability was verified through the expected `TypeError` when attempting item assignment. Exercise 19 also checked independent selection of suitable collection types and set operations.
 
 ## Completed blocks
 
@@ -34,14 +34,17 @@ Exercises: 01–10.
 - Iterating and filtering
 - Inserting, popping, sorting, and reversing
 - Combining list operations in a playlist program
+- Preserving duplicate entries when required
 
-Exercises completed: 11–15.
+Exercises completed: 11–15 and 19.
 
 #### Tuples — introduction covered
 
 - Ordered collection concept
 - Indexing, length, membership, and iteration explained
 - Immutability verified by attempting reassignment and observing `TypeError`
+
+Exercise completed: 16.
 
 #### Sets — basic operations practiced
 
@@ -52,7 +55,7 @@ Exercises completed: 11–15.
 - Set order is not guaranteed
 - Union, intersection, and difference between sets
 
-Exercises completed: 17–18.
+Exercises completed: 17–19.
 
 ## Observed strengths
 
@@ -62,6 +65,8 @@ Exercises completed: 17–18.
 - Can combine several known operations in a single program.
 - Can use feedback to locate and correct logic mistakes.
 - Tests code in the terminal and checks the actual output.
+- Can select a list when repeated values must remain and sets when unique values are needed.
+- Can choose the appropriate set comparison based on the desired result.
 
 ## Topics to reinforce
 
@@ -87,10 +92,10 @@ The amount of extra practice is adjusted to demonstrated understanding. Strong r
 
 ## Latest completed exercise
 
-**Exercise 18 — Set Operations**
+**Exercise 19 — Collections Challenge**
 
-Compared two game collections by combining their unique items, finding shared games, and identifying items present only in the PC collection. The task provided the operation names, so independent selection of set operations remains a skill to assess in a future open-ended task.
+Selected a list to preserve duplicate games, grouped account settings into one collection for iteration and membership checking, and correctly used set intersection, union, and difference to compare game libraries. The learner explained the reasons for these choices.
 
 ## Next checkpoint
 
-Move to dictionaries and continue with open-ended tasks that do not name the required methods.
+Study dictionaries, then complete a mixed task that requires choosing among lists, tuples, sets, and dictionaries without being told which structure to use.
