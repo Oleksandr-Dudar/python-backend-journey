@@ -4,9 +4,7 @@
 
 This block introduces Python's built-in collection types and teaches how to store, access, update, search, and process groups of values.
 
-## Topics
-
-### Lists — core operations covered
+## Lists — core operations covered
 
 - Creating lists
 - Zero-based indexing and negative indexes
@@ -20,30 +18,53 @@ This block introduces Python's built-in collection types and teaches how to stor
 - Sorting with `sort()`
 - Reversing order with `reverse()`
 
+## Tuples — introduced, practical check pending
+
+- Ordered collections
+- Accessing elements by index
+- Tuple length and membership checks
+- Iterating over a tuple
+- Immutability: tuple elements cannot be reassigned
+
+The practical verification for changing a tuple element and observing the resulting `TypeError` has not yet been completed.
+
+## Sets — basic operations covered
+
+- Unique values and automatic duplicate removal
+- Adding elements with `add()`
+- Removing elements with `remove()`
+- Membership checks with `in`
+- Counting elements with `len()`
+- Iterating over a set with `for`
+- Set iteration order is not guaranteed
+
 ### Coming next
 
-- Tuples: ordered collections that cannot be modified after creation
-- Sets: collections of unique values
-- Dictionaries: key-value data, lookup, insertion, and updates
+- Tuple immutability practical check
+- Set union, intersection, and difference
+- Dictionaries: key-value data, lookup, insertion, updates, and deletion
+- Choosing the right collection for a problem
 
 ## Exercises
 
-| # | File | What it practices |
-|---:|---|---|
-| 11 | `11_games_collection.py` | Creating a list, indexes, `append()`, `remove()`, `len()`, and iteration |
-| 12 | `12_game_library.py` | Updating list elements and searching with `in` |
-| 13 | `13_game_filter.py` | Filtering list items with `for`, `if`, and `len()` |
-| 14 | `14_list_management.py` | Inserting, popping, sorting, and reversing list items |
-| 15 | `15_playlist_manager.py` | Applying list methods, membership checks, counting, filtering, and sorting in one program |
+| # | File | What it practices | Status |
+|---:|---|---|---|
+| 11 | `11_games_collection.py` | Creating a list, indexes, `append()`, `remove()`, `len()`, and iteration | Complete |
+| 12 | `12_game_library.py` | Updating list elements and searching with `in` | Complete |
+| 13 | `13_game_filter.py` | Filtering list items with `for`, `if`, and `len()` | Complete |
+| 14 | `14_list_management.py` | Inserting, popping, sorting, and reversing list items | Complete |
+| 15 | `15_playlist_manager.py` | Combining list operations in one program | Complete |
+| 16 | — | Tuple immutability practical verification | Pending |
+| 17 | `17_unique_game_library.py` | Unique values, add/remove, search, count, and iteration with a set | Complete |
 
 ## Run an exercise
 
 From the repository root:
 
 ```powershell
-python .\02-python-collections\15_playlist_manager.py
+python .\02-python-collections\17_unique_game_library.py
 ```
 
 ## Current learning checkpoint
 
-The learner can combine common list operations in a small console program. Core list operations have been covered; a short review can be used later to reinforce edge cases before moving on to tuples and sets.
+The learner can work with the core list methods and has demonstrated the basic set workflow in a console exercise. Tuple immutability has been explained but still needs a hands-on check. Continue with tuple verification and more set operations before dictionaries.
