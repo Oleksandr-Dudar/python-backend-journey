@@ -39,7 +39,7 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 
 - [x] Tuple syntax and ordered elements introduced
 - [x] Indexing, `len()`, membership, and iteration explained
-- [ ] Verify immutability by attempting to reassign an element
+- [x] Verify immutability by attempting to reassign an element and observing `TypeError`
 
 ### Sets
 
