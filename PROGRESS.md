@@ -5,11 +5,11 @@ This file is the current snapshot of the Python Backend learning journey. It is 
 ## Current position
 
 - **Current block:** 02 — Python Collections
-- **Current subtopic:** Lists covered; basic sets practiced; tuple verification pending
-- **Completed practical exercises:** 16
-- **Next topics:** Tuple immutability check, set operations, dictionaries
+- **Current subtopic:** Lists and tuple fundamentals covered; basic sets practiced
+- **Completed practical exercises:** 17
+- **Next topics:** Set union, intersection, difference, then dictionaries
 
-Exercise 16 was introduced but its hands-on verification has not yet been observed. Exercise 17 is complete.
+Exercises 16 and 17 are complete. Tuple immutability was verified through the expected `TypeError` when attempting item assignment.
 
 ## Completed blocks
 
@@ -41,8 +41,7 @@ Exercises completed: 11–15.
 
 - Ordered collection concept
 - Indexing, length, membership, and iteration explained
-- Immutability explained
-- Practical reassignment test still pending
+- Immutability verified by attempting reassignment and observing `TypeError`
 
 #### Sets — basic operations practiced
 
@@ -93,4 +92,4 @@ Created a set with duplicate game names, observed that duplicate values are stor
 
 ## Next checkpoint
 
-Verify tuple immutability in a short practical, then study set union, intersection, and difference before moving to dictionaries.
+Study set union, intersection, and difference, then move to dictionaries.
