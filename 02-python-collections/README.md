@@ -2,7 +2,7 @@
 
 **Status:** In progress
 
-This block introduces Python's built-in collection types and teaches how to store, access, update, search, and process groups of values.
+This block introduces Python's four built-in collection types and teaches how to store, access, update, search, and process groups of values.
 
 ## Lists — core operations covered
 
@@ -53,10 +53,11 @@ Immutability was verified by attempting to reassign an element and observing the
 
 Exercise 20 introduced dictionary syntax with references. Exercise 21 tested these operations without a supplied code example; the learner independently wrote the dictionary updates, membership check, iteration, and count, and corrected an unpacking error after testing.
 
-### Coming next
+## Final checkpoint
 
-- Nested collections and structures
-- Choosing the right collection for a problem
+- Choose the right collection type for each part of a task.
+- Combine the four collection types in one small program.
+- Explain why each collection fits its role.
 
 ## Exercises
 
@@ -88,4 +89,4 @@ Tasks should describe the required outcome without naming the exact Python metho
 
 ## Current learning checkpoint
 
-The learner has completed core list operations, verified tuple immutability, practiced set operations, and demonstrated independent use of common dictionary operations. The next step is nested collections, followed by a mixed task requiring independent selection among collection types.
+The learner has completed core list operations, verified tuple immutability, practiced set operations, and demonstrated independent use of common dictionary operations. The only remaining step in this block is the final mixed-collection checkpoint.
