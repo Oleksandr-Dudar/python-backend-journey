@@ -7,8 +7,8 @@ Each exercise is written while learning a topic, reviewed, and added after it wo
 ## Current status
 
 - **Current block:** 02 — Python Collections
-- **Completed practical exercises:** 15
-- **Current focus:** Core list operations completed; moving to tuples and sets
+- **Completed practical exercises:** 16
+- **Current focus:** Tuple practice and further set operations, then dictionaries
 - **Environment:** Python 3.13, Git, Visual Studio Code, Windows 11
 
 See [PROGRESS.md](PROGRESS.md) for the current learning status and [ROADMAP.md](ROADMAP.md) for the adaptive study plan.
@@ -35,7 +35,8 @@ python-backend-journey/
 │   ├── 12_game_library.py
 │   ├── 13_game_filter.py
 │   ├── 14_list_management.py
-│   └── 15_playlist_manager.py
+│   ├── 15_playlist_manager.py
+│   └── 17_unique_game_library.py
 ├── .gitignore
 ├── LEARNING_LOG.md
 ├── PROGRESS.md
@@ -66,12 +67,12 @@ From the repository root, run a file with Python:
 
 ```powershell
 python .\01-python-fundamentals\03_age_calculator.py
-python .\02-python-collections\15_playlist_manager.py
+python .\02-python-collections\17_unique_game_library.py
 ```
 
 You can also open an exercise in Visual Studio Code and run it in the integrated terminal.
 
-The root-level `main.py` is a scratch file. The numbered exercises inside learning-block folders are the organized curriculum.
+The root-level `main.py` is a scratch file. The numbered exercises inside learning-block folders are the organized curriculum. Exercise 16 (Tuple) is still awaiting its practical verification; it is not counted among completed exercises.
 
 ## Progress and learning history
 
