@@ -6,7 +6,7 @@ This block introduces Python's built-in collection types and teaches how to stor
 
 ## Topics
 
-### Lists — currently studying
+### Lists — core operations covered
 
 - Creating lists
 - Zero-based indexing and negative indexes
@@ -34,15 +34,16 @@ This block introduces Python's built-in collection types and teaches how to stor
 | 12 | `12_game_library.py` | Updating list elements and searching with `in` |
 | 13 | `13_game_filter.py` | Filtering list items with `for`, `if`, and `len()` |
 | 14 | `14_list_management.py` | Inserting, popping, sorting, and reversing list items |
+| 15 | `15_playlist_manager.py` | Applying list methods, membership checks, counting, filtering, and sorting in one program |
 
 ## Run an exercise
 
 From the repository root:
 
 ```powershell
-python .\02-python-collections\14_list_management.py
+python .\02-python-collections\15_playlist_manager.py
 ```
 
 ## Current learning checkpoint
 
-The learner can create and modify lists, access elements, check membership, iterate and filter items, and use common list methods. Next, reinforce list behavior with a small variation, then introduce tuples and sets.
+The learner can combine common list operations in a small console program. Core list operations have been covered; a short review can be used later to reinforce edge cases before moving on to tuples and sets.
