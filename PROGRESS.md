@@ -5,10 +5,10 @@ This file is the current snapshot of the Python Backend learning journey. It is 
 ## Current position
 
 - **Current block:** 02 — Python Collections
-- **Current subtopic:** Lists
-- **Completed practical exercises:** 13
+- **Current subtopic:** Lists, nearing completion
+- **Completed practical exercises:** 14
 - **Overall stage:** Beginner Python foundations; building confidence with collections
-- **Next topics:** Finish list operations, then tuples, sets, and dictionaries
+- **Next topics:** List review, tuples, sets, and dictionaries
 
 ## Completed blocks
 
@@ -27,20 +27,24 @@ Exercises: 01–10.
 Covered so far:
 
 - Creating lists and accessing elements by index
-- Reading the first and last elements
+- Reading first and last elements
 - Updating values by index
 - Adding and removing elements
 - Counting elements with `len()`
 - Membership checks with `in`
 - Iterating over lists
 - Filtering list items with conditions
+- Inserting elements with `insert()`
+- Removing and capturing an element with `pop()`
+- Sorting and reversing lists with `sort()` and `reverse()`
 
-Exercises completed: 11–13.
+Exercises completed: 11–14.
 
 ## Observed strengths
 
 - Can combine input, conditions, loops, and lists in small console programs.
-- Understands basic list operations and direct iteration through list items.
+- Can use common list methods to update, remove, sort, and reverse data.
+- Can use the value returned by `pop()`.
 - Can use feedback to locate and correct logic mistakes.
 - Tests code in the terminal and checks the actual output.
 
@@ -50,6 +54,7 @@ Exercises completed: 11–13.
 - Distinguish `len(games)` from `len(game)`.
 - Read comparison boundaries carefully, such as `> 5` versus `> 4`.
 - Remember that string membership checks are case-sensitive unless the input is normalized.
+- Remember that list methods such as `sort()` and `reverse()` modify the existing list.
 
 These are normal practice points, not blockers. They should be revisited in later exercises.
 
@@ -66,10 +71,10 @@ The amount of extra practice is adjusted to the demonstrated understanding. A st
 
 ## Latest completed exercise
 
-**Exercise 13 — Game Filter**
+**Exercise 14 — List Management**
 
-Filtered a list of games by checking the length of each individual name inside a `for` loop. A five-character name was used to test the boundary condition.
+Inserted a game at a specified index, removed and captured the item at index 2 with `pop()`, sorted the list, and reversed its order. The displayed terminal output matched the expected operations.
 
 ## Next checkpoint
 
-Complete a short list review task, then study tuples and sets. Dictionaries will follow after those concepts.
+Complete one short list review task, then introduce tuples and sets. Dictionaries will follow after those concepts.
