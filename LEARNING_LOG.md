@@ -78,6 +78,7 @@ A chronological record of the Python Backend learning journey.
 16. Game configuration tuple: access tuple values and verify immutability by attempting to reassign an element.
 17. Unique game library: demonstrate duplicate removal, add and remove set elements, search with `in`, count with `len()`, and iterate over the set.
 18. Game library comparison: combine two sets, find shared games, and identify games unique to the PC set.
+19. Collection challenge: independently choose a list to preserve duplicate games, process account settings as a collection, and use set comparison to find shared, combined, and one-sided game libraries.
 
 ### Tools used
 
@@ -109,8 +110,9 @@ A chronological record of the Python Backend learning journey.
 - When a task lists the exact methods to use, the implementation is guided; future exercises will assess independent method selection.
 - Sets automatically discard duplicate values.
 - A set does not guarantee a stable display order, so do not rely on the order of its elements.
+- Choose a list when order and repeated values must be preserved; choose a set when uniqueness is required.
+- A collection can make it possible to process several related values with one loop instead of separate code for each value.
 
 ### Next session
 
-- Set union, intersection, and difference
-- Dictionaries
+- Dictionaries: key-value pairs and basic operations
