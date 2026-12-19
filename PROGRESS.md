@@ -6,10 +6,10 @@ This file is the current snapshot of the Python Backend learning journey. It is 
 
 - **Current block:** 02 — Python Collections
 - **Current subtopic:** Lists, tuples, sets, and introductory dictionary operations
-- **Completed practical exercises:** 20
+- **Completed practical exercises:** 21
 - **Next topics:** Nested collections, then mixed-collection practice
 
-Exercises 16–20 are complete as practice. Exercise 20 introduced dictionary operations and was completed with syntax references, so independent recall still needs a separate check.
+Exercises 16–21 are complete as practice. Exercise 20 introduced dictionary operations and was completed with syntax references. Exercise 21 demonstrated independent use of dictionary operations, including fixing an unpacking error after running the code.
 
 ## Completed blocks
 
@@ -57,15 +57,16 @@ Exercise completed: 16.
 
 Exercises completed: 17–19.
 
-#### Dictionaries — introduction practiced
+#### Dictionaries — introductory and core operations practiced
 
 - Key-value pairs
 - Read, add, update, and delete entries
 - Membership checks for keys
 - Iteration over key-value pairs
 - Counting entries
+- Independent use of these operations in a server configuration task
 
-Exercise completed with references: 20. Independent recall remains to be checked.
+Exercises completed: 20–21. Exercise 20 used syntax references; exercise 21 was completed without a supplied code example.
 
 ## Observed strengths
 
@@ -77,12 +78,13 @@ Exercise completed with references: 20. Independent recall remains to be checked
 - Tests code in the terminal and checks the actual output.
 - Can select a list when repeated values must remain and sets when unique values are needed.
 - Can choose the appropriate set comparison based on the desired result.
-- Can follow new Python syntax examples and adapt them in a practical program.
+- Can independently write common dictionary operations after an introductory guided exercise.
+- Can diagnose and correct an unpacking error while working with dictionary iteration.
 
 ## Topics to reinforce
 
-- Recall dictionary syntax without copying an example.
-- Use native boolean values `True` and `False`, rather than quoted strings.
+- Nested dictionaries and collections.
+- Selecting the right collection for a problem without being told which type to use.
 - Distinguish a collection variable from the individual item used in a loop.
 - Distinguish the length of a collection from the length of one string.
 - Read comparison boundaries carefully, such as `> 5` versus `> 4`.
@@ -105,10 +107,10 @@ The amount of extra practice is adjusted to demonstrated understanding. Strong r
 
 ## Latest completed exercise
 
-**Exercise 20 — Account Manager**
+**Exercise 21 — Game Server Config**
 
-Practiced creating a dictionary, reading values by key, updating and adding entries, deleting an entry, checking for a key, iterating over key-value pairs, and counting entries. The learner used syntax references during the exercise, so the next checkpoint will test recall without those examples.
+Independently created and modified a dictionary, checked for a key, iterated over key-value pairs, and counted the final entries. The learner initially encountered an unpacking error while iterating, then corrected the loop and confirmed the expected output.
 
 ## Next checkpoint
 
-Practice a nested data structure, then complete a mixed task that requires choosing among lists, tuples, sets, and dictionaries without being told which structure to use.
+Practice nested collections, then complete a mixed task that requires choosing among lists, tuples, sets, and dictionaries without being told which structure to use.
