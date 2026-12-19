@@ -55,7 +55,7 @@ A chronological record of the Python Backend learning journey.
 
 - Tuple syntax and ordered elements
 - Indexing, `len()`, membership checks, and iteration
-- Immutability explained; practical reassignment test still pending
+- Immutability: tuple elements cannot be reassigned; reassignment test produced the expected `TypeError`
 
 #### Sets
 
@@ -74,9 +74,8 @@ A chronological record of the Python Backend learning journey.
 13. Game filter: display only game names longer than five characters using a `for` loop and an `if` condition.
 14. Game manager: insert an item, remove and capture an item with `pop()`, sort the list, and reverse its order.
 15. Playlist manager: combine list operations in one console program.
+16. Game configuration tuple: access tuple values and verify immutability by attempting to reassign an element.
 17. Unique game library: demonstrate duplicate removal, add and remove set elements, search with `in`, count with `len()`, and iterate over the set.
-
-**Pending practical:** Exercise 16 — Tuple immutability check.
 
 ### Tools used
 
@@ -109,6 +108,5 @@ A chronological record of the Python Backend learning journey.
 
 ### Next session
 
-- Verify tuple immutability with a reassignment attempt
 - Set union, intersection, and difference
 - Dictionaries
