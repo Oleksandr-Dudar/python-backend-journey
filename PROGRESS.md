@@ -7,7 +7,7 @@ This file is the current snapshot of the Python Backend learning journey. It is 
 - **Current block:** 02 — Python Collections
 - **Current subtopic:** Lists, tuples, sets, and introductory dictionary operations
 - **Completed practical exercises:** 21
-- **Next topics:** Nested collections, then mixed-collection practice
+- **Next step:** Final mixed-collection checkpoint
 
 Exercises 16–21 are complete as practice. Exercise 20 introduced dictionary operations and was completed with syntax references. Exercise 21 demonstrated independent use of dictionary operations, including fixing an unpacking error after running the code.
 
@@ -83,8 +83,9 @@ Exercises completed: 20–21. Exercise 20 used syntax references; exercise 21 wa
 
 ## Topics to reinforce
 
-- Nested dictionaries and collections.
 - Selecting the right collection for a problem without being told which type to use.
+- Recall dictionary syntax without copying an example.
+- Use native boolean values `True` and `False`, rather than quoted strings.
 - Distinguish a collection variable from the individual item used in a loop.
 - Distinguish the length of a collection from the length of one string.
 - Read comparison boundaries carefully, such as `> 5` versus `> 4`.
@@ -113,4 +114,4 @@ Independently created and modified a dictionary, checked for a key, iterated ove
 
 ## Next checkpoint
 
-Practice nested collections, then complete a mixed task that requires choosing among lists, tuples, sets, and dictionaries without being told which structure to use.
+Complete one mixed task requiring the learner to choose among lists, tuples, sets, and dictionaries without being told which structure to use.
