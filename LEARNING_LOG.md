@@ -130,4 +130,4 @@ A chronological record of the Python Backend learning journey.
 
 ### Next session
 
-- Nested collections and choosing the right collection for a problem
+- Final mixed-collection checkpoint: choose among list, tuple, set, and dictionary based on the requirements
