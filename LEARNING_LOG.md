@@ -40,18 +40,32 @@ A chronological record of the Python Backend learning journey.
 
 ### Topics studied
 
-- Lists (`list`)
-- Zero-based indexing and negative indexes
+#### Lists
+
+- Lists (`list`) and zero-based indexing
 - Reading and updating list elements
 - Adding elements with `append()` and `insert()`
 - Removing elements with `remove()` and `pop()`
-- Getting the number of elements with `len()`
+- Counting elements with `len()`
 - Checking membership with `in`
-- Iterating over a list with a `for` loop
-- Filtering list items with an `if` condition
-- Using `len()` on individual strings inside a list
-- Sorting lists with `sort()`
-- Reversing list order with `reverse()`
+- Iterating and filtering with `for` and `if`
+- Sorting with `sort()` and reversing with `reverse()`
+
+#### Tuples
+
+- Tuple syntax and ordered elements
+- Indexing, `len()`, membership checks, and iteration
+- Immutability explained; practical reassignment test still pending
+
+#### Sets
+
+- Creating a set and automatic removal of duplicate values
+- Adding elements with `add()`
+- Removing elements with `remove()`
+- Membership checks with `in`
+- Counting with `len()`
+- Iterating with `for`
+- Set order is not guaranteed
 
 ### Practical exercises completed
 
@@ -59,7 +73,10 @@ A chronological record of the Python Backend learning journey.
 12. Game library: update, add, and remove games; search for a game with `in`; count and display all games.
 13. Game filter: display only game names longer than five characters using a `for` loop and an `if` condition.
 14. Game manager: insert an item, remove and capture an item with `pop()`, sort the list, and reverse its order.
-15. Playlist manager: combine `append()`, `insert()`, `pop()`, `in`, `len()`, a filtered `for` loop, and `sort()` in one console program.
+15. Playlist manager: combine list operations in one console program.
+17. Unique game library: demonstrate duplicate removal, add and remove set elements, search with `in`, count with `len()`, and iterate over the set.
+
+**Pending practical:** Exercise 16 — Tuple immutability check.
 
 ### Tools used
 
@@ -81,16 +98,17 @@ A chronological record of the Python Backend learning journey.
 - A `for` loop can repeat an operation over a fixed sequence of values.
 - A list stores multiple values in one variable; indexing starts at zero.
 - A `for` loop can iterate directly over the items in a list.
-- The `in` operator checks whether a value exists in a list.
-- `len(list)` counts list items, while `len(item)` can count characters in a string.
+- The `in` operator checks whether a value exists in a collection.
+- `len(collection)` counts elements, while `len(item)` can count characters in a string.
 - An `if` statement inside a `for` loop can filter which items are displayed.
-- `insert(index, value)` inserts an item at a position.
-- `pop(index)` removes and returns the item at that position.
+- `insert(index, value)` inserts a list item at a position.
+- `pop(index)` removes and returns a list item at that position.
 - `sort()` sorts a list in place; `reverse()` reverses its current order in place.
+- Sets automatically discard duplicate values.
+- A set does not guarantee a stable display order, so do not rely on the order of its elements.
 
 ### Next session
 
-- Tuples
-- Sets
+- Verify tuple immutability with a reassignment attempt
+- Set union, intersection, and difference
 - Dictionaries
-- A collection review after the new types are introduced
