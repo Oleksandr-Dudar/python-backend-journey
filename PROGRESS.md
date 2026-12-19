@@ -5,10 +5,11 @@ This file is the current snapshot of the Python Backend learning journey. It is 
 ## Current position
 
 - **Current block:** 02 — Python Collections
-- **Current subtopic:** Lists covered; moving to other collection types
-- **Completed practical exercises:** 15
-- **Overall stage:** Beginner Python foundations; progressing through built-in collections
-- **Next topics:** Tuples, sets, and dictionaries
+- **Current subtopic:** Lists covered; basic sets practiced; tuple verification pending
+- **Completed practical exercises:** 16
+- **Next topics:** Tuple immutability check, set operations, dictionaries
+
+Exercise 16 was introduced but its hands-on verification has not yet been observed. Exercise 17 is complete.
 
 ## Completed blocks
 
@@ -27,39 +28,51 @@ Exercises: 01–10.
 #### Lists — core operations covered
 
 - Creating lists and accessing elements by index
-- Reading first and last elements
 - Updating values by index
-- Adding and removing elements with list methods
-- Counting elements with `len()`
-- Membership checks with `in`
-- Iterating over lists
-- Filtering list items with conditions
-- Inserting and removing elements by position
-- Sorting and reversing lists
-- Combining list methods and loops in a small playlist program
+- Adding and removing elements
+- Counting elements and checking membership
+- Iterating and filtering
+- Inserting, popping, sorting, and reversing
+- Combining list operations in a playlist program
 
 Exercises completed: 11–15.
 
-Tuples, sets, and dictionaries have not yet been studied.
+#### Tuples — introduction covered
+
+- Ordered collection concept
+- Indexing, length, membership, and iteration explained
+- Immutability explained
+- Practical reassignment test still pending
+
+#### Sets — basic operations practiced
+
+- Duplicate removal
+- Adding and removing elements
+- Membership checks
+- Counting and iteration
+- Set order is not guaranteed
+
+Exercise completed: 17.
 
 ## Observed strengths
 
-- Can combine input, conditions, loops, and lists in small console programs.
+- Can combine input, conditions, loops, and collections in small console programs.
 - Can use common list methods to update, remove, sort, and reverse data.
-- Can use the value returned by `pop()`.
+- Can use values returned by methods such as `pop()`.
 - Can combine several known operations in a single program.
 - Can use feedback to locate and correct logic mistakes.
 - Tests code in the terminal and checks the actual output.
 
 ## Topics to reinforce
 
-- Distinguish the whole collection (for example, `songs`) from one item (for example, `song`).
-- Distinguish `len(songs)` from `len(song)`.
+- Distinguish a collection variable from the individual item used in a loop.
+- Distinguish the length of a collection from the length of one string.
 - Read comparison boundaries carefully, such as `> 5` versus `> 4`.
 - Remember that string membership checks are case-sensitive unless the input is normalized.
-- Remember that methods such as `sort()` modify the existing list.
+- Remember that list methods such as `sort()` modify the existing list.
+- Remember that sets are unordered and should not be treated like index-based lists.
 
-These are normal practice points, not blockers. Revisit them when useful.
+These are normal practice points. Revisit them when useful.
 
 ## How progress is evaluated
 
@@ -74,10 +87,10 @@ The amount of extra practice is adjusted to demonstrated understanding. Strong r
 
 ## Latest completed exercise
 
-**Exercise 15 — Playlist Manager**
+**Exercise 17 — Unique Game Library**
 
-Combined list insertion, appending, removing and capturing the last item, membership search, item counting, filtering by string length, and sorting in one console program.
+Created a set with duplicate game names, observed that duplicate values are stored only once, added and removed values, searched for a game, counted the set, and iterated through its items. The terminal output confirmed the expected behavior.
 
 ## Next checkpoint
 
-Introduce tuples and sets, then dictionaries. A short list review can be included in a later mixed-collections task.
+Verify tuple immutability in a short practical, then study set union, intersection, and difference before moving to dictionaries.
