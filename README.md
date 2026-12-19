@@ -7,7 +7,7 @@ Each exercise is written while learning a topic, reviewed, and added after it wo
 ## Current status
 
 - **Current block:** 02 — Python Collections
-- **Completed practical exercises:** 17
+- **Completed practical exercises:** 18
 - **Current focus:** Tuple practice and further set operations, then dictionaries
 - **Environment:** Python 3.13, Git, Visual Studio Code, Windows 11
 
