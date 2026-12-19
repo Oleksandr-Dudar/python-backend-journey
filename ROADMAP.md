@@ -20,7 +20,7 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 
 ## Block 02 — Python Collections
 
-**Status:** In progress
+**Status:** Completed
 
 ### Lists
 
@@ -41,6 +41,8 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 - [x] Tuple syntax and ordered elements introduced
 - [x] Indexing, `len()`, membership, and iteration explained
 - [x] Verify immutability by attempting to reassign an element and observing `TypeError`
+- [x] Use positive and negative indexes
+- [x] Understand basic slicing with start, stop, and step
 
 ### Sets
 
@@ -61,13 +63,15 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 
 ### Final block checkpoint
 
-- [ ] Choose the right collection for a problem
-- [ ] Combine lists, tuples, sets, and dictionaries in one practical task
-- [ ] Explain the reasons for the chosen structures
+- [x] Choose the right collection for a problem
+- [x] Combine lists, tuples, sets, and dictionaries in one practical task
+- [x] Explain the reasons for the chosen structures
 
-**Exit checkpoint:** Independently choose and use the appropriate collection types in a small program that reads, updates, searches, and processes data.
+**Exit checkpoint:** Passed. The learner independently selected and used the appropriate collection types in a mixed program that read, updated, searched, and processed data.
 
 ## Block 03 — Functions and Modules
+
+**Status:** Next
 
 - [ ] Define and call functions
 - [ ] Parameters and arguments
