@@ -43,14 +43,17 @@ A chronological record of my Python Backend learning journey.
 - Lists (`list`)
 - Zero-based indexing
 - Accessing the first and last elements
+- Updating list items by index
 - Adding elements with `append()`
 - Removing elements with `remove()`
 - Getting the number of elements with `len()`
+- Checking membership with `in`
 - Iterating over a list with a `for` loop
 
 ### Practical exercises completed
 
 11. Games collection: create a list, access elements, add and remove a game, count elements, and print every item with a `for` loop.
+12. Game library: update, add, and remove games; search for a game with `in`; count and display all games.
 
 ### Tools used
 
@@ -72,6 +75,7 @@ A chronological record of my Python Backend learning journey.
 - A `for` loop can repeat an operation over a fixed sequence of values.
 - A list stores multiple values in one variable; indexing starts at zero.
 - A `for` loop can iterate directly over the items in a list.
+- The `in` operator checks whether a value exists in a list.
 
 ### Next session
 
