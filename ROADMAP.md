@@ -53,10 +53,11 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 
 ### Dictionaries
 
-- [ ] Key-value pairs
-- [ ] Read, add, update, and delete entries
-- [ ] Iterate over keys and values
-- [ ] Check whether a key exists
+- [x] Key-value pairs
+- [x] Read, add, update, and delete entries
+- [x] Iterate over keys and values
+- [x] Check whether a key exists
+- [ ] Recall dictionary syntax independently
 - [ ] Choose the right collection for a problem
 
 **Exit checkpoint:** Choose an appropriate collection and write a small program that creates, reads, updates, searches, and processes its data.
