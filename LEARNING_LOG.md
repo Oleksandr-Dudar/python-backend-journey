@@ -68,6 +68,16 @@ A chronological record of the Python Backend learning journey.
 - Set order is not guaranteed
 - Set union, intersection, and difference for comparing collections
 
+#### Dictionaries
+
+- Key-value pairs and accessing values by key
+- Adding and updating entries
+- Deleting entries
+- Checking whether a key exists
+- Iterating over key-value pairs with `items()`
+- Counting entries with `len()`
+- First account-manager exercise completed with syntax references; independent recall remains to be checked
+
 ### Practical exercises completed
 
 11. Games collection: create a list, access elements, add and remove a game, count elements, and print every item with a `for` loop.
@@ -79,6 +89,7 @@ A chronological record of the Python Backend learning journey.
 17. Unique game library: demonstrate duplicate removal, add and remove set elements, search with `in`, count with `len()`, and iterate over the set.
 18. Game library comparison: combine two sets, find shared games, and identify games unique to the PC set.
 19. Collection challenge: independently choose a list to preserve duplicate games, process account settings as a collection, and use set comparison to find shared, combined, and one-sided game libraries.
+20. Account manager: first practical with a dictionary; read, update, add, delete, check a key, iterate over key-value pairs, and count entries. Completed with syntax references.
 
 ### Tools used
 
@@ -112,7 +123,9 @@ A chronological record of the Python Backend learning journey.
 - A set does not guarantee a stable display order, so do not rely on the order of its elements.
 - Choose a list when order and repeated values must be preserved; choose a set when uniqueness is required.
 - A collection can make it possible to process several related values with one loop instead of separate code for each value.
+- A dictionary stores values under named keys; use the actual boolean value `True` or `False`, not quoted strings, when a flag is required.
+- A non-empty string such as `"False"` is truthy; converting text with `bool()` does not parse the word as a boolean literal.
 
 ### Next session
 
-- Dictionaries: key-value pairs and basic operations
+- Nested collections and choosing the right collection for a problem
