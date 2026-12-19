@@ -41,22 +41,24 @@ A chronological record of the Python Backend learning journey.
 ### Topics studied
 
 - Lists (`list`)
-- Zero-based indexing
-- Accessing the first and last elements
-- Updating list items by index
-- Adding elements with `append()`
-- Removing elements with `remove()`
+- Zero-based indexing and negative indexes
+- Reading and updating list elements
+- Adding elements with `append()` and `insert()`
+- Removing elements with `remove()` and `pop()`
 - Getting the number of elements with `len()`
 - Checking membership with `in`
 - Iterating over a list with a `for` loop
 - Filtering list items with an `if` condition
 - Using `len()` on individual strings inside a list
+- Sorting lists with `sort()`
+- Reversing list order with `reverse()`
 
 ### Practical exercises completed
 
 11. Games collection: create a list, access elements, add and remove a game, count elements, and print every item with a `for` loop.
 12. Game library: update, add, and remove games; search for a game with `in`; count and display all games.
 13. Game filter: display only game names longer than five characters using a `for` loop and an `if` condition.
+14. Game manager: insert an item, remove and capture an item with `pop()`, sort the list, and reverse its order.
 
 ### Tools used
 
@@ -81,10 +83,13 @@ A chronological record of the Python Backend learning journey.
 - The `in` operator checks whether a value exists in a list.
 - `len(list)` counts list items, while `len(item)` can count characters in a string.
 - An `if` statement inside a `for` loop can filter which items are displayed.
+- `insert(index, value)` inserts an item at a position.
+- `pop(index)` removes and returns the item at that position.
+- `sort()` sorts a list in place; `reverse()` reverses its current order in place.
 
 ### Next session
 
-- More list operations and edge cases
+- A short list review and edge cases
 - Tuples
 - Sets
 - Dictionaries
