@@ -36,7 +36,7 @@ A chronological record of the Python Backend learning journey.
 
 ## Session 02 — Python Collections
 
-**Status:** In progress
+**Status:** Completed
 
 ### Topics studied
 
@@ -50,6 +50,7 @@ A chronological record of the Python Backend learning journey.
 - Checking membership with `in`
 - Iterating and filtering with `for` and `if`
 - Sorting with `sort()` and reversing with `reverse()`
+- Preserving order and duplicate values when required
 
 #### Tuples
 
@@ -91,6 +92,7 @@ A chronological record of the Python Backend learning journey.
 19. Collection challenge: independently choose a list to preserve duplicate games, process account settings as a collection, and use set comparison to find shared, combined, and one-sided game libraries.
 20. Account manager: first practical with a dictionary; read, update, add, delete, check a key, iterate over key-value pairs, and count entries. Completed with syntax references.
 21. Game server config: independently read, update, add, and delete dictionary entries; check key membership, iterate over all key-value pairs, and count entries. The learner corrected an unpacking error after testing the loop.
+22. Collections final: combine a list, dictionary, tuple, and set in one program; complete the required updates, membership checks, iteration, and counts; explain why each structure fits its task.
 
 ### Tools used
 
@@ -119,7 +121,7 @@ A chronological record of the Python Backend learning journey.
 - `pop(index)` removes and returns a list item at that position.
 - `sort()` sorts a list in place; `reverse()` reverses its current order in place.
 - Set union combines unique values from both sets; intersection finds shared values; difference keeps values present only in the left set.
-- When a task lists the exact methods to use, the implementation is guided; future exercises will assess independent method selection.
+- When a task lists the exact methods to use, the implementation is guided; later exercises assess independent method selection.
 - Sets automatically discard duplicate values.
 - A set does not guarantee a stable display order, so do not rely on the order of its elements.
 - Choose a list when order and repeated values must be preserved; choose a set when uniqueness is required.
@@ -127,7 +129,13 @@ A chronological record of the Python Backend learning journey.
 - A dictionary stores values under named keys; use the actual boolean value `True` or `False`, not quoted strings, when a flag is required.
 - A non-empty string such as `"False"` is truthy; converting text with `bool()` does not parse the word as a boolean literal.
 - Iterating directly over dictionary keys and unpacking two loop variables causes an unpacking error; use the dictionary's key-value item pairs when both are needed.
+- Slicing uses `start:stop:step`; the stop index is excluded.
+- Choose collection types based on required behavior: order and duplicates, immutability, uniqueness, or named key-value access.
+
+### Block result
+
+Block 02 — Python Collections is completed. The learner practiced all four collection types and passed a final mixed task that required selecting the correct type for each part.
 
 ### Next session
 
-- Final mixed-collection checkpoint: choose among list, tuple, set, and dictionary based on the requirements
+- Block 03 — Functions and Modules
