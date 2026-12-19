@@ -6,8 +6,8 @@ This file is the current snapshot of the Python Backend learning journey. It is 
 
 - **Current block:** 02 — Python Collections
 - **Current subtopic:** Lists and tuple fundamentals covered; basic sets practiced
-- **Completed practical exercises:** 17
-- **Next topics:** Set union, intersection, difference, then dictionaries
+- **Completed practical exercises:** 18
+- **Next topics:** Dictionaries, then mixed-collection practice
 
 Exercises 16 and 17 are complete. Tuple immutability was verified through the expected `TypeError` when attempting item assignment.
 
@@ -50,8 +50,9 @@ Exercises completed: 11–15.
 - Membership checks
 - Counting and iteration
 - Set order is not guaranteed
+- Union, intersection, and difference between sets
 
-Exercise completed: 17.
+Exercises completed: 17–18.
 
 ## Observed strengths
 
@@ -86,10 +87,10 @@ The amount of extra practice is adjusted to demonstrated understanding. Strong r
 
 ## Latest completed exercise
 
-**Exercise 17 — Unique Game Library**
+**Exercise 18 — Set Operations**
 
-Created a set with duplicate game names, observed that duplicate values are stored only once, added and removed values, searched for a game, counted the set, and iterated through its items. The terminal output confirmed the expected behavior.
+Compared two game collections by combining their unique items, finding shared games, and identifying items present only in the PC collection. The task provided the operation names, so independent selection of set operations remains a skill to assess in a future open-ended task.
 
 ## Next checkpoint
 
-Study set union, intersection, and difference, then move to dictionaries.
+Move to dictionaries and continue with open-ended tasks that do not name the required methods.
