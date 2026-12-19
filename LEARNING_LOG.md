@@ -34,6 +34,24 @@ A chronological record of my Python Backend learning journey.
 9. Even numbers from 2 to 20 using `for` and `range()`.
 10. Multiplication table generated with a `for` loop.
 
+## Session 02 — Python Collections
+
+**Status:** In progress
+
+### Topics studied
+
+- Lists (`list`)
+- Zero-based indexing
+- Accessing the first and last elements
+- Adding elements with `append()`
+- Removing elements with `remove()`
+- Getting the number of elements with `len()`
+- Iterating over a list with a `for` loop
+
+### Practical exercises completed
+
+11. Games collection: create a list, access elements, add and remove a game, count elements, and print every item with a `for` loop.
+
 ### Tools used
 
 - Python 3.13.3
@@ -52,7 +70,11 @@ A chronological record of my Python Backend learning journey.
 - An attempt counter can track every guess, including the first one.
 - `range(start, stop, step)` generates a sequence and excludes the stop value.
 - A `for` loop can repeat an operation over a fixed sequence of values.
+- A list stores multiple values in one variable; indexing starts at zero.
+- A `for` loop can iterate directly over the items in a list.
 
 ### Next session
 
-- Introduction to lists
+- More list operations
+- Looping through lists
+- Introduction to tuples, sets, and dictionaries
