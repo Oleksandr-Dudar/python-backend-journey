@@ -58,10 +58,14 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 - [x] Iterate over keys and values
 - [x] Check whether a key exists
 - [x] Practice common dictionary operations without a supplied example
-- [ ] Work with nested collections
-- [ ] Choose the right collection for a problem
 
-**Exit checkpoint:** Choose an appropriate collection and write a small program that creates, reads, updates, searches, and processes its data.
+### Final block checkpoint
+
+- [ ] Choose the right collection for a problem
+- [ ] Combine lists, tuples, sets, and dictionaries in one practical task
+- [ ] Explain the reasons for the chosen structures
+
+**Exit checkpoint:** Independently choose and use the appropriate collection types in a small program that reads, updates, searches, and processes data.
 
 ## Block 03 — Functions and Modules
 
