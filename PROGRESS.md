@@ -4,12 +4,10 @@ This file is the current snapshot of the Python Backend learning journey. It is 
 
 ## Current position
 
-- **Current block:** 02 — Python Collections
-- **Current subtopic:** Lists, tuples, sets, and introductory dictionary operations
-- **Completed practical exercises:** 21
-- **Next step:** Final mixed-collection checkpoint
-
-Exercises 16–21 are complete as practice. Exercise 20 introduced dictionary operations and was completed with syntax references. Exercise 21 demonstrated independent use of dictionary operations, including fixing an unpacking error after running the code.
+- **Current block:** 03 — Functions and Modules
+- **Previous block:** 02 — Python Collections (completed)
+- **Completed practical exercises:** 22
+- **Next topic:** Defining and calling functions
 
 ## Completed blocks
 
@@ -23,69 +21,56 @@ Exercises: 01–10.
 
 ### 02 — Python Collections
 
-**Status:** In progress
+**Status:** Completed
 
-#### Lists — core operations covered
+#### Lists
 
 - Creating lists and accessing elements by index
-- Updating values by index
-- Adding and removing elements
-- Counting elements and checking membership
-- Iterating and filtering
+- Updating, adding, and removing values
+- Counting, membership checks, iteration, and filtering
 - Inserting, popping, sorting, and reversing
-- Combining list operations in a playlist program
 - Preserving duplicate entries when required
 
-Exercises completed: 11–15 and 19.
-
-#### Tuples — introduction covered
+#### Tuples
 
 - Ordered collection concept
-- Indexing, length, membership, and iteration explained
+- Indexing, length, membership, and iteration
 - Immutability verified by attempting reassignment and observing `TypeError`
 
-Exercise completed: 16.
+#### Sets
 
-#### Sets — basic operations practiced
-
-- Duplicate removal
+- Unique values and automatic duplicate removal
 - Adding and removing elements
-- Membership checks
-- Counting and iteration
-- Set order is not guaranteed
+- Membership checks, counting, and iteration
 - Union, intersection, and difference between sets
+- Set order is not guaranteed
 
-Exercises completed: 17–19.
-
-#### Dictionaries — introductory and core operations practiced
+#### Dictionaries
 
 - Key-value pairs
-- Read, add, update, and delete entries
+- Reading, adding, updating, and deleting entries
 - Membership checks for keys
 - Iteration over key-value pairs
 - Counting entries
-- Independent use of these operations in a server configuration task
 
-Exercises completed: 20–21. Exercise 20 used syntax references; exercise 21 was completed without a supplied code example.
+Exercises completed: 11–22. Exercise 20 used syntax references during the introduction to dictionaries; exercise 21 tested independent dictionary operations; exercise 22 combined all four collection types in one final program.
 
 ## Observed strengths
 
 - Can combine input, conditions, loops, and collections in small console programs.
 - Can use common list methods to update, remove, sort, and reverse data.
 - Can use values returned by methods such as `pop()`.
-- Can combine several known operations in a single program.
-- Can use feedback to locate and correct logic mistakes.
-- Tests code in the terminal and checks the actual output.
-- Can select a list when repeated values must remain and sets when unique values are needed.
-- Can choose the appropriate set comparison based on the desired result.
-- Can independently write common dictionary operations after an introductory guided exercise.
+- Can select a list when repeated values and order must be preserved.
+- Understands tuple immutability and basic indexing/slicing.
+- Can use sets to maintain unique values and compare collections.
+- Can independently write common dictionary operations after a guided introduction.
 - Can diagnose and correct an unpacking error while working with dictionary iteration.
+- Can select between list, tuple, set, and dictionary based on the requirements of a small program.
+- Uses terminal output to verify behavior and correct mistakes.
 
-## Topics to reinforce
+## Topics to reinforce over time
 
-- Selecting the right collection for a problem without being told which type to use.
 - Recall dictionary syntax without copying an example.
-- Use native boolean values `True` and `False`, rather than quoted strings.
 - Distinguish a collection variable from the individual item used in a loop.
 - Distinguish the length of a collection from the length of one string.
 - Read comparison boundaries carefully, such as `> 5` versus `> 4`.
@@ -108,10 +93,16 @@ The amount of extra practice is adjusted to demonstrated understanding. Strong r
 
 ## Latest completed exercise
 
-**Exercise 21 — Game Server Config**
+**Exercise 22 — Collections Final**
 
-Independently created and modified a dictionary, checked for a key, iterated over key-value pairs, and counted the final entries. The learner initially encountered an unpacking error while iterating, then corrected the loop and confirmed the expected output.
+Completed a single program combining:
+- A list for a game library that preserves order and duplicates.
+- A dictionary for account fields that are accessed by key.
+- A tuple for the fixed supported-platform collection.
+- A set for unique game tags.
+
+The learner completed all four parts and explained the reason for each structure.
 
 ## Next checkpoint
 
-Complete one mixed task requiring the learner to choose among lists, tuples, sets, and dictionaries without being told which structure to use.
+Begin Block 03 — Functions and Modules with defining and calling functions, then parameters and return values.
