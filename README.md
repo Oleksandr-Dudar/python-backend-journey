@@ -6,9 +6,10 @@ Each exercise is written while learning a topic, reviewed, and added after it wo
 
 ## Current status
 
-- **Current block:** 02 — Python Collections
-- **Completed practical exercises:** 21
-- **Current focus:** Final mixed-collection checkpoint
+- **Current block:** 03 — Functions and Modules
+- **Completed practical exercises:** 22
+- **Completed blocks:** 01 — Python Fundamentals; 02 — Python Collections
+- **Current focus:** Functions, parameters, and return values
 - **Environment:** Python 3.13, Git, Visual Studio Code, Windows 11
 
 See [PROGRESS.md](PROGRESS.md) for the current learning status and [ROADMAP.md](ROADMAP.md) for the adaptive study plan.
@@ -41,7 +42,8 @@ python-backend-journey/
 │   ├── 18_set_operations.py
 │   ├── 19_collection_challenge.py
 │   ├── 20_account_manager.py
-│   └── 21_game_server_config.py
+│   ├── 21_game_server_config.py
+│   └── 22_collections_final.py
 ├── .gitignore
 ├── LEARNING_LOG.md
 ├── PROGRESS.md
@@ -55,8 +57,8 @@ python-backend-journey/
 | Block | Topics | Status |
 |---|---|---|
 | [01 — Python Fundamentals](01-python-fundamentals/README.md) | Variables, types, input/output, conditions, loops | Completed |
-| [02 — Python Collections](02-python-collections/README.md) | Lists, tuples, sets, dictionaries | In progress |
-| 03 — Functions and Modules | Functions, parameters, return values, imports | Planned |
+| [02 — Python Collections](02-python-collections/README.md) | Lists, tuples, sets, dictionaries | Completed |
+| 03 — Functions and Modules | Functions, parameters, return values, imports | In progress |
 | 04 — Files and Errors | File handling, exceptions, validation | Planned |
 | 05 — Object-Oriented Programming | Classes, objects, methods, composition | Planned |
 | 06 — Developer Workflow | Virtual environments, packages, testing, type hints | Planned |
@@ -72,12 +74,12 @@ From the repository root, run a file with Python:
 
 ```powershell
 python .\01-python-fundamentals\03_age_calculator.py
-python .\02-python-collections\21_game_server_config.py
+python .\02-python-collections\22_collections_final.py
 ```
 
 You can also open an exercise in Visual Studio Code and run it in the integrated terminal.
 
-The root-level `main.py` is a scratch file. The numbered exercises inside learning-block folders are the organized curriculum. Exercises 11–21 have been completed as practice. Exercise 20 used syntax references while introducing dictionaries; exercise 21 tested dictionary operations without a supplied code example. The tuple immutability exercise was verified by attempting to reassign a tuple element and observing the expected `TypeError`.
+The root-level `main.py` is a scratch file. The numbered exercises inside learning-block folders are the organized curriculum. Exercises 11–22 have been completed as practice. Exercise 20 used syntax references while introducing dictionaries; exercise 21 tested dictionary operations independently; exercise 22 was the final mixed-collection challenge. The tuple immutability exercise was verified by attempting to reassign a tuple element and observing the expected `TypeError`.
 
 ## Progress and learning history
 
