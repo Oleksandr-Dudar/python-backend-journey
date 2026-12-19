@@ -5,11 +5,11 @@ This file is the current snapshot of the Python Backend learning journey. It is 
 ## Current position
 
 - **Current block:** 02 — Python Collections
-- **Current subtopic:** Lists, tuples, and basic sets covered
-- **Completed practical exercises:** 19
-- **Next topics:** Dictionaries, then mixed-collection practice
+- **Current subtopic:** Lists, tuples, sets, and introductory dictionary operations
+- **Completed practical exercises:** 20
+- **Next topics:** Nested collections, then mixed-collection practice
 
-Exercises 16–19 are complete. Tuple immutability was verified through the expected `TypeError` when attempting item assignment. Exercise 19 also checked independent selection of suitable collection types and set operations.
+Exercises 16–20 are complete as practice. Exercise 20 introduced dictionary operations and was completed with syntax references, so independent recall still needs a separate check.
 
 ## Completed blocks
 
@@ -57,6 +57,16 @@ Exercise completed: 16.
 
 Exercises completed: 17–19.
 
+#### Dictionaries — introduction practiced
+
+- Key-value pairs
+- Read, add, update, and delete entries
+- Membership checks for keys
+- Iteration over key-value pairs
+- Counting entries
+
+Exercise completed with references: 20. Independent recall remains to be checked.
+
 ## Observed strengths
 
 - Can combine input, conditions, loops, and collections in small console programs.
@@ -67,9 +77,12 @@ Exercises completed: 17–19.
 - Tests code in the terminal and checks the actual output.
 - Can select a list when repeated values must remain and sets when unique values are needed.
 - Can choose the appropriate set comparison based on the desired result.
+- Can follow new Python syntax examples and adapt them in a practical program.
 
 ## Topics to reinforce
 
+- Recall dictionary syntax without copying an example.
+- Use native boolean values `True` and `False`, rather than quoted strings.
 - Distinguish a collection variable from the individual item used in a loop.
 - Distinguish the length of a collection from the length of one string.
 - Read comparison boundaries carefully, such as `> 5` versus `> 4`.
@@ -92,10 +105,10 @@ The amount of extra practice is adjusted to demonstrated understanding. Strong r
 
 ## Latest completed exercise
 
-**Exercise 19 — Collections Challenge**
+**Exercise 20 — Account Manager**
 
-Selected a list to preserve duplicate games, grouped account settings into one collection for iteration and membership checking, and correctly used set intersection, union, and difference to compare game libraries. The learner explained the reasons for these choices.
+Practiced creating a dictionary, reading values by key, updating and adding entries, deleting an entry, checking for a key, iterating over key-value pairs, and counting entries. The learner used syntax references during the exercise, so the next checkpoint will test recall without those examples.
 
 ## Next checkpoint
 
-Study dictionaries, then complete a mixed task that requires choosing among lists, tuples, sets, and dictionaries without being told which structure to use.
+Practice a nested data structure, then complete a mixed task that requires choosing among lists, tuples, sets, and dictionaries without being told which structure to use.
