@@ -7,8 +7,8 @@ Each exercise is written while learning a topic, reviewed, and added after it wo
 ## Current status
 
 - **Current block:** 02 — Python Collections
-- **Completed practical exercises:** 19
-- **Current focus:** Dictionaries
+- **Completed practical exercises:** 20
+- **Current focus:** Nested collections and choosing the right collection for a problem
 - **Environment:** Python 3.13, Git, Visual Studio Code, Windows 11
 
 See [PROGRESS.md](PROGRESS.md) for the current learning status and [ROADMAP.md](ROADMAP.md) for the adaptive study plan.
@@ -39,7 +39,8 @@ python-backend-journey/
 │   ├── 16_tuple_immutability.py
 │   ├── 17_unique_game_library.py
 │   ├── 18_set_operations.py
-│   └── 19_collection_challenge.py
+│   ├── 19_collection_challenge.py
+│   └── 20_account_manager.py
 ├── .gitignore
 ├── LEARNING_LOG.md
 ├── PROGRESS.md
@@ -70,12 +71,12 @@ From the repository root, run a file with Python:
 
 ```powershell
 python .\01-python-fundamentals\03_age_calculator.py
-python .\02-python-collections\19_collection_challenge.py
+python .\02-python-collections\20_account_manager.py
 ```
 
 You can also open an exercise in Visual Studio Code and run it in the integrated terminal.
 
-The root-level `main.py` is a scratch file. The numbered exercises inside learning-block folders are the organized curriculum. Exercises 11–19 are complete. The tuple immutability exercise was verified by attempting to reassign a tuple element and observing the expected `TypeError`.
+The root-level `main.py` is a scratch file. The numbered exercises inside learning-block folders are the organized curriculum. Exercises 11–20 have been completed as practice; exercise 20 used syntax references while learning dictionaries. The tuple immutability exercise was verified by attempting to reassign a tuple element and observing the expected `TypeError`.
 
 ## Progress and learning history
 
