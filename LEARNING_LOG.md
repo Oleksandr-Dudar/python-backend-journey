@@ -49,11 +49,14 @@ A chronological record of my Python Backend learning journey.
 - Getting the number of elements with `len()`
 - Checking membership with `in`
 - Iterating over a list with a `for` loop
+- Filtering list items with an `if` condition
+- Using `len()` on individual strings inside a list
 
 ### Practical exercises completed
 
 11. Games collection: create a list, access elements, add and remove a game, count elements, and print every item with a `for` loop.
 12. Game library: update, add, and remove games; search for a game with `in`; count and display all games.
+13. Game filter: display only game names longer than five characters using a `for` loop and an `if` condition.
 
 ### Tools used
 
@@ -76,6 +79,8 @@ A chronological record of my Python Backend learning journey.
 - A list stores multiple values in one variable; indexing starts at zero.
 - A `for` loop can iterate directly over the items in a list.
 - The `in` operator checks whether a value exists in a list.
+- `len(list)` counts list items, while `len(item)` can count characters in a string.
+- An `if` statement inside a `for` loop can filter which items are displayed.
 
 ### Next session
 
