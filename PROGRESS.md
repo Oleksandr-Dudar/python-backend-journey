@@ -5,10 +5,10 @@ This file is the current snapshot of the Python Backend learning journey. It is 
 ## Current position
 
 - **Current block:** 02 — Python Collections
-- **Current subtopic:** Lists, nearing completion
-- **Completed practical exercises:** 14
-- **Overall stage:** Beginner Python foundations; building confidence with collections
-- **Next topics:** List review, tuples, sets, and dictionaries
+- **Current subtopic:** Lists covered; moving to other collection types
+- **Completed practical exercises:** 15
+- **Overall stage:** Beginner Python foundations; progressing through built-in collections
+- **Next topics:** Tuples, sets, and dictionaries
 
 ## Completed blocks
 
@@ -24,57 +24,60 @@ Exercises: 01–10.
 
 **Status:** In progress
 
-Covered so far:
+#### Lists — core operations covered
 
 - Creating lists and accessing elements by index
 - Reading first and last elements
 - Updating values by index
-- Adding and removing elements
+- Adding and removing elements with list methods
 - Counting elements with `len()`
 - Membership checks with `in`
 - Iterating over lists
 - Filtering list items with conditions
-- Inserting elements with `insert()`
-- Removing and capturing an element with `pop()`
-- Sorting and reversing lists with `sort()` and `reverse()`
+- Inserting and removing elements by position
+- Sorting and reversing lists
+- Combining list methods and loops in a small playlist program
 
-Exercises completed: 11–14.
+Exercises completed: 11–15.
+
+Tuples, sets, and dictionaries have not yet been studied.
 
 ## Observed strengths
 
 - Can combine input, conditions, loops, and lists in small console programs.
 - Can use common list methods to update, remove, sort, and reverse data.
 - Can use the value returned by `pop()`.
+- Can combine several known operations in a single program.
 - Can use feedback to locate and correct logic mistakes.
 - Tests code in the terminal and checks the actual output.
 
 ## Topics to reinforce
 
-- Distinguish the whole collection (for example, `games`) from one item (for example, `game`).
-- Distinguish `len(games)` from `len(game)`.
+- Distinguish the whole collection (for example, `songs`) from one item (for example, `song`).
+- Distinguish `len(songs)` from `len(song)`.
 - Read comparison boundaries carefully, such as `> 5` versus `> 4`.
 - Remember that string membership checks are case-sensitive unless the input is normalized.
-- Remember that list methods such as `sort()` and `reverse()` modify the existing list.
+- Remember that methods such as `sort()` modify the existing list.
 
-These are normal practice points, not blockers. They should be revisited in later exercises.
+These are normal practice points, not blockers. Revisit them when useful.
 
 ## How progress is evaluated
 
-A block is not considered complete merely because its examples have been copied. The learner should be able to:
+A block is not considered complete merely because examples have been copied. The learner should be able to:
 
 1. Explain the main idea in their own words.
 2. Write a small solution with limited or no hints.
 3. Test normal and edge-case inputs.
 4. Find and correct a simple mistake.
 
-The amount of extra practice is adjusted to the demonstrated understanding. A strong result leads to harder tasks; recurring mistakes lead to focused reinforcement.
+The amount of extra practice is adjusted to demonstrated understanding. Strong results lead to harder tasks; recurring mistakes lead to focused reinforcement.
 
 ## Latest completed exercise
 
-**Exercise 14 — List Management**
+**Exercise 15 — Playlist Manager**
 
-Inserted a game at a specified index, removed and captured the item at index 2 with `pop()`, sorted the list, and reversed its order. The displayed terminal output matched the expected operations.
+Combined list insertion, appending, removing and capturing the last item, membership search, item counting, filtering by string length, and sorting in one console program.
 
 ## Next checkpoint
 
-Complete one short list review task, then introduce tuples and sets. Dictionaries will follow after those concepts.
+Introduce tuples and sets, then dictionaries. A short list review can be included in a later mixed-collections task.
