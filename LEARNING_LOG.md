@@ -59,6 +59,7 @@ A chronological record of the Python Backend learning journey.
 12. Game library: update, add, and remove games; search for a game with `in`; count and display all games.
 13. Game filter: display only game names longer than five characters using a `for` loop and an `if` condition.
 14. Game manager: insert an item, remove and capture an item with `pop()`, sort the list, and reverse its order.
+15. Playlist manager: combine `append()`, `insert()`, `pop()`, `in`, `len()`, a filtered `for` loop, and `sort()` in one console program.
 
 ### Tools used
 
@@ -89,7 +90,7 @@ A chronological record of the Python Backend learning journey.
 
 ### Next session
 
-- A short list review and edge cases
 - Tuples
 - Sets
 - Dictionaries
+- A collection review after the new types are introduced
