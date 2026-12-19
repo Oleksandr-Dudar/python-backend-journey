@@ -41,9 +41,21 @@ Immutability was verified by attempting to reassign an element and observing the
 - Finding shared values with `intersection()`
 - Finding values unique to one set with `difference()`
 
+## Dictionaries — introductory operations practiced
+
+- Storing data as key-value pairs
+- Reading values by key
+- Adding new entries and updating existing values
+- Deleting entries
+- Checking whether a key exists
+- Iterating over key-value pairs with `items()`
+- Counting entries with `len()`
+
+The first dictionary exercise was completed with syntax references. The concepts have been introduced and practiced, but independent recall will be checked in a later task.
+
 ### Coming next
 
-- Dictionaries: key-value data, lookup, insertion, updates, and deletion
+- Nested collections and structures
 - Choosing the right collection for a problem
 
 ## Exercises
@@ -59,13 +71,14 @@ Immutability was verified by attempting to reassign an element and observing the
 | 17 | `17_unique_game_library.py` | Unique values, add/remove, search, count, and iteration with a set | Complete |
 | 18 | `18_set_operations.py` | Union, intersection, difference, and combined set size | Complete |
 | 19 | `19_collection_challenge.py` | Choosing between list and set, processing account settings, and comparing libraries | Complete |
+| 20 | `20_account_manager.py` | First practice with dictionary creation, lookup, update, deletion, membership, iteration, and count | Complete with references |
 
 ## Run an exercise
 
 From the repository root:
 
 ```powershell
-python .\02-python-collections\19_collection_challenge.py
+python .\02-python-collections\20_account_manager.py
 ```
 
 ## Practice design
@@ -74,4 +87,4 @@ Tasks should describe the required outcome without naming the exact Python metho
 
 ## Current learning checkpoint
 
-The learner has completed the core list exercises, verified tuple immutability, and demonstrated basic set operations. In the open-ended collection challenge, they independently selected a list to preserve duplicate games, used a collection to process account settings in a loop, and selected the correct set operations to compare game libraries. Next, study dictionaries.
+The learner has completed core list operations, verified tuple immutability, practiced set operations, and completed a first guided dictionary manager using key-value pairs. The next step is to practice nested collections and then complete a mixed task requiring independent collection selection.
