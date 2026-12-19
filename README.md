@@ -7,7 +7,7 @@ Each exercise is written while learning a topic, reviewed, and added after it wo
 ## Current status
 
 - **Current block:** 02 — Python Collections
-- **Completed practical exercises:** 16
+- **Completed practical exercises:** 17
 - **Current focus:** Tuple practice and further set operations, then dictionaries
 - **Environment:** Python 3.13, Git, Visual Studio Code, Windows 11
 
@@ -36,6 +36,7 @@ python-backend-journey/
 │   ├── 13_game_filter.py
 │   ├── 14_list_management.py
 │   ├── 15_playlist_manager.py
+│   ├── 16_tuple_immutability.py
 │   └── 17_unique_game_library.py
 ├── .gitignore
 ├── LEARNING_LOG.md
@@ -72,7 +73,7 @@ python .\02-python-collections\17_unique_game_library.py
 
 You can also open an exercise in Visual Studio Code and run it in the integrated terminal.
 
-The root-level `main.py` is a scratch file. The numbered exercises inside learning-block folders are the organized curriculum. Exercise 16 (Tuple) is still awaiting its practical verification; it is not counted among completed exercises.
+The root-level `main.py` is a scratch file. The numbered exercises inside learning-block folders are the organized curriculum. Exercises 11–17 are complete. Tuple immutability was verified by attempting to reassign a tuple element and observing the expected `TypeError`.
 
 ## Progress and learning history
 
