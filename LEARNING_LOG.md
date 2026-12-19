@@ -1,6 +1,6 @@
 # Learning Log
 
-A chronological record of my Python Backend learning journey.
+A chronological record of the Python Backend learning journey.
 
 ## Session 01 — Python Fundamentals
 
@@ -84,6 +84,7 @@ A chronological record of my Python Backend learning journey.
 
 ### Next session
 
-- More list operations
-- Looping through lists
-- Introduction to tuples, sets, and dictionaries
+- More list operations and edge cases
+- Tuples
+- Sets
+- Dictionaries
