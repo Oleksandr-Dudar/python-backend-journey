@@ -51,7 +51,7 @@ Immutability was verified by attempting to reassign an element and observing the
 - Iterating over key-value pairs with `items()`
 - Counting entries with `len()`
 
-The first dictionary exercise was completed with syntax references. The concepts have been introduced and practiced, but independent recall will be checked in a later task.
+Exercise 20 introduced dictionary syntax with references. Exercise 21 tested these operations without a supplied code example; the learner independently wrote the dictionary updates, membership check, iteration, and count, and corrected an unpacking error after testing.
 
 ### Coming next
 
@@ -72,13 +72,14 @@ The first dictionary exercise was completed with syntax references. The concepts
 | 18 | `18_set_operations.py` | Union, intersection, difference, and combined set size | Complete |
 | 19 | `19_collection_challenge.py` | Choosing between list and set, processing account settings, and comparing libraries | Complete |
 | 20 | `20_account_manager.py` | First practice with dictionary creation, lookup, update, deletion, membership, iteration, and count | Complete with references |
+| 21 | `21_game_server_config.py` | Independent dictionary lookup, update, insertion, deletion, membership, iteration, and count | Complete independently |
 
 ## Run an exercise
 
 From the repository root:
 
 ```powershell
-python .\02-python-collections\20_account_manager.py
+python .\02-python-collections\21_game_server_config.py
 ```
 
 ## Practice design
@@ -87,4 +88,4 @@ Tasks should describe the required outcome without naming the exact Python metho
 
 ## Current learning checkpoint
 
-The learner has completed core list operations, verified tuple immutability, practiced set operations, and completed a first guided dictionary manager using key-value pairs. The next step is to practice nested collections and then complete a mixed task requiring independent collection selection.
+The learner has completed core list operations, verified tuple immutability, practiced set operations, and demonstrated independent use of common dictionary operations. The next step is nested collections, followed by a mixed task requiring independent selection among collection types.
