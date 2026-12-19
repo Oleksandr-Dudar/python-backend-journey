@@ -18,7 +18,7 @@ This block introduces Python's built-in collection types and teaches how to stor
 - Sorting with `sort()`
 - Reversing order with `reverse()`
 
-## Tuples — introduced, practical check pending
+## Tuples — basic concepts and immutability covered
 
 - Ordered collections
 - Accessing elements by index
@@ -26,7 +26,7 @@ This block introduces Python's built-in collection types and teaches how to stor
 - Iterating over a tuple
 - Immutability: tuple elements cannot be reassigned
 
-The practical verification for changing a tuple element and observing the resulting `TypeError` has not yet been completed.
+Immutability was verified by attempting to reassign an element and observing the expected `TypeError`.
 
 ## Sets — basic operations covered
 
@@ -40,7 +40,6 @@ The practical verification for changing a tuple element and observing the result
 
 ### Coming next
 
-- Tuple immutability practical check
 - Set union, intersection, and difference
 - Dictionaries: key-value data, lookup, insertion, updates, and deletion
 - Choosing the right collection for a problem
@@ -54,7 +53,7 @@ The practical verification for changing a tuple element and observing the result
 | 13 | `13_game_filter.py` | Filtering list items with `for`, `if`, and `len()` | Complete |
 | 14 | `14_list_management.py` | Inserting, popping, sorting, and reversing list items | Complete |
 | 15 | `15_playlist_manager.py` | Combining list operations in one program | Complete |
-| 16 | — | Tuple immutability practical verification | Pending |
+| 16 | `16_tuple_immutability.py` | Tuple indexing, membership, iteration, and immutability | Complete |
 | 17 | `17_unique_game_library.py` | Unique values, add/remove, search, count, and iteration with a set | Complete |
 
 ## Run an exercise
@@ -67,4 +66,4 @@ python .\02-python-collections\17_unique_game_library.py
 
 ## Current learning checkpoint
 
-The learner can work with the core list methods and has demonstrated the basic set workflow in a console exercise. Tuple immutability has been explained but still needs a hands-on check. Continue with tuple verification and more set operations before dictionaries.
+The learner has completed the core list exercises, verified tuple immutability, and demonstrated basic set operations. Next, study set union, intersection, and difference before dictionaries.
