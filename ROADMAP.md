@@ -47,7 +47,7 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 - [x] Add and remove elements
 - [x] Check membership and count elements
 - [x] Iterate over a set
-- [ ] Set union, intersection, and difference
+- [x] Set union, intersection, and difference
 
 ### Dictionaries
 
