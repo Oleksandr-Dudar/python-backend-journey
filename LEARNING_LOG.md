@@ -66,6 +66,7 @@ A chronological record of the Python Backend learning journey.
 - Counting with `len()`
 - Iterating with `for`
 - Set order is not guaranteed
+- Set union, intersection, and difference for comparing collections
 
 ### Practical exercises completed
 
@@ -76,6 +77,7 @@ A chronological record of the Python Backend learning journey.
 15. Playlist manager: combine list operations in one console program.
 16. Game configuration tuple: access tuple values and verify immutability by attempting to reassign an element.
 17. Unique game library: demonstrate duplicate removal, add and remove set elements, search with `in`, count with `len()`, and iterate over the set.
+18. Game library comparison: combine two sets, find shared games, and identify games unique to the PC set.
 
 ### Tools used
 
@@ -103,6 +105,8 @@ A chronological record of the Python Backend learning journey.
 - `insert(index, value)` inserts a list item at a position.
 - `pop(index)` removes and returns a list item at that position.
 - `sort()` sorts a list in place; `reverse()` reverses its current order in place.
+- Set union combines unique values from both sets; intersection finds shared values; difference keeps values present only in the left set.
+- When a task lists the exact methods to use, the implementation is guided; future exercises will assess independent method selection.
 - Sets automatically discard duplicate values.
 - A set does not guarantee a stable display order, so do not rely on the order of its elements.
 
