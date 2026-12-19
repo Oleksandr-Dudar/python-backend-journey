@@ -37,10 +37,12 @@ Immutability was verified by attempting to reassign an element and observing the
 - Counting elements with `len()`
 - Iterating over a set with `for`
 - Set iteration order is not guaranteed
+- Combining sets with `union()`
+- Finding shared values with `intersection()`
+- Finding values unique to one set with `difference()`
 
 ### Coming next
 
-- Set union, intersection, and difference
 - Dictionaries: key-value data, lookup, insertion, updates, and deletion
 - Choosing the right collection for a problem
 
@@ -55,6 +57,7 @@ Immutability was verified by attempting to reassign an element and observing the
 | 15 | `15_playlist_manager.py` | Combining list operations in one program | Complete |
 | 16 | `16_tuple_immutability.py` | Tuple indexing, membership, iteration, and immutability | Complete |
 | 17 | `17_unique_game_library.py` | Unique values, add/remove, search, count, and iteration with a set | Complete |
+| 18 | `18_set_operations.py` | Union, intersection, difference, and combined set size | Complete |
 
 ## Run an exercise
 
@@ -64,6 +67,10 @@ From the repository root:
 python .\02-python-collections\17_unique_game_library.py
 ```
 
+## Practice design
+
+Tasks should describe the required outcome without naming the exact Python methods or syntax, unless the goal is to teach a new method explicitly. This keeps later exercises focused on independent problem solving.
+
 ## Current learning checkpoint
 
-The learner has completed the core list exercises, verified tuple immutability, and demonstrated basic set operations. Next, study set union, intersection, and difference before dictionaries.
+The learner has completed the core list exercises, verified tuple immutability, and demonstrated basic set operations and compared two sets using union, intersection, and difference. Next, study dictionaries.
