@@ -8,7 +8,7 @@ Each exercise is written while learning a topic, reviewed, and added after it wo
 
 - **Current block:** 02 — Python Collections
 - **Completed practical exercises:** 21
-- **Current focus:** Nested collections and choosing the right collection for a problem
+- **Current focus:** Final mixed-collection checkpoint
 - **Environment:** Python 3.13, Git, Visual Studio Code, Windows 11
 
 See [PROGRESS.md](PROGRESS.md) for the current learning status and [ROADMAP.md](ROADMAP.md) for the adaptive study plan.
