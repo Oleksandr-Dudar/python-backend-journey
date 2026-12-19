@@ -58,13 +58,14 @@ Immutability was verified by attempting to reassign an element and observing the
 | 16 | `16_tuple_immutability.py` | Tuple indexing, membership, iteration, and immutability | Complete |
 | 17 | `17_unique_game_library.py` | Unique values, add/remove, search, count, and iteration with a set | Complete |
 | 18 | `18_set_operations.py` | Union, intersection, difference, and combined set size | Complete |
+| 19 | `19_collection_challenge.py` | Choosing between list and set, processing account settings, and comparing libraries | Complete |
 
 ## Run an exercise
 
 From the repository root:
 
 ```powershell
-python .\02-python-collections\17_unique_game_library.py
+python .\02-python-collections\19_collection_challenge.py
 ```
 
 ## Practice design
@@ -73,4 +74,4 @@ Tasks should describe the required outcome without naming the exact Python metho
 
 ## Current learning checkpoint
 
-The learner has completed the core list exercises, verified tuple immutability, and demonstrated basic set operations and compared two sets using union, intersection, and difference. Next, study dictionaries.
+The learner has completed the core list exercises, verified tuple immutability, and demonstrated basic set operations. In the open-ended collection challenge, they independently selected a list to preserve duplicate games, used a collection to process account settings in a loop, and selected the correct set operations to compare game libraries. Next, study dictionaries.
