@@ -35,12 +35,27 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 - [x] Sort and reverse lists
 - [x] Combine list operations in a practical program
 
-### Other built-in collections
+### Tuples
 
-- [ ] Tuples
-- [ ] Sets and uniqueness
-- [ ] Dictionaries and key-value pairs
-- [ ] Choosing the right collection for a problem
+- [x] Tuple syntax and ordered elements introduced
+- [x] Indexing, `len()`, membership, and iteration explained
+- [ ] Verify immutability by attempting to reassign an element
+
+### Sets
+
+- [x] Create sets and understand unique values
+- [x] Add and remove elements
+- [x] Check membership and count elements
+- [x] Iterate over a set
+- [ ] Set union, intersection, and difference
+
+### Dictionaries
+
+- [ ] Key-value pairs
+- [ ] Read, add, update, and delete entries
+- [ ] Iterate over keys and values
+- [ ] Check whether a key exists
+- [ ] Choose the right collection for a problem
 
 **Exit checkpoint:** Choose an appropriate collection and write a small program that creates, reads, updates, searches, and processes its data.
 
