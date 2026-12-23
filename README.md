@@ -61,10 +61,13 @@ python-backend-journey/
 | 03 — Functions and Modules | Functions, parameters, return values, imports | In progress |
 | 04 — Files and Errors | File handling, exceptions, validation | Planned |
 | 05 — Object-Oriented Programming | Classes, objects, methods, composition | Planned |
-| 06 — Developer Workflow | Virtual environments, packages, testing, type hints | Planned |
+| 06 — Developer Workflow | Virtual environments, packages, testing, type hints, Linux, Git, algorithms | Planned |
 | 07 — Databases | SQL, PostgreSQL, relational data | Planned |
-| 08 — Backend Development | HTTP, REST, FastAPI, authentication | Planned |
-| 09 — Deployment and Projects | Docker, deployment, portfolio projects | Planned |
+| 08 — Web and Backend Foundations | HTTP, REST, networking, authentication, async/await | Planned |
+| 09 — FastAPI | CRUD, PostgreSQL, validation, authentication, Redis, API tests | Planned |
+| 10 — Production Skills and Portfolio | Docker, CI, deployment, tested backend project | Planned |
+
+After the ten Backend blocks, a separate [AI Engineering continuation](ROADMAP.md#ai-engineering-continuation-after-backend) covers data and applied mathematics, ML/PyTorch, LLMs/RAG/agents, training and deployment. These topics are planned, not already mastered.
 
 The roadmap is adaptive: the next topic and amount of practice depend on demonstrated understanding, not only on the number of lessons completed.
 
