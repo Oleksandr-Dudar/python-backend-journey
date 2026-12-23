@@ -79,6 +79,7 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 - [ ] Scope
 - [ ] Imports and modules
 - [ ] Standard library basics
+- [ ] Break problems into functions; test edge cases and use readable names
 
 **Exit checkpoint:** Refactor a longer console program into small reusable functions.
 
@@ -111,6 +112,9 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 - [ ] Debugging in VS Code
 - [ ] Automated tests and `pytest`
 - [ ] Type hints and code quality
+- [ ] Linux and terminal basics: navigation, files, permissions, processes, environment variables
+- [ ] Git and GitHub: commits, branches, merges, pull requests, and resolving simple conflicts
+- [ ] Basic algorithms and data structures: searching, sorting, and time/space complexity through small Python exercises
 
 **Exit checkpoint:** Create a clean Python project with dependencies, tests, and documentation.
 
@@ -132,6 +136,8 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 - [ ] JSON and REST API principles
 - [ ] Client-server architecture
 - [ ] Authentication and authorization concepts
+- [ ] Networking basics: DNS, TCP/IP, HTTPS, timeouts and retries
+- [ ] Synchronous vs asynchronous execution, `async`/`await`, concurrency and blocking I/O
 
 **Exit checkpoint:** Explain and design the endpoints for a small API.
 
@@ -145,6 +151,8 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 - [ ] Database integration
 - [ ] Authentication
 - [ ] API testing and documentation
+- [ ] Async database access, transactions and pagination
+- [ ] Redis basics: caching, TTLs, invalidation and when caching is useful
 
 **Exit checkpoint:** Build a tested CRUD API backed by PostgreSQL.
 
@@ -157,8 +165,51 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 - [ ] Basic CI
 - [ ] Security fundamentals
 - [ ] Build and document portfolio projects
+- [ ] Build a complete FastAPI + PostgreSQL project with authentication, validation, tests, Docker, CI and a reproducible README
+- [ ] Observe and troubleshoot the deployed service using logs and health checks
 
 **Exit checkpoint:** Deploy and explain a complete backend project.
+
+## AI Engineering continuation (after Backend)
+
+**Status:** Planned — begin after the ten backend blocks or when the adaptive review shows readiness. The backend block numbering and current learning progress remain unchanged. These stages are not completed skills.
+
+### A — Python for data and applied mathematics
+
+- [ ] NumPy arrays, shapes, vectors, matrices and vectorized operations
+- [ ] Pandas data loading, cleaning, joins and summaries
+- [ ] Applied linear algebra, probability, statistics and derivatives through small Python examples
+- [ ] Data visualization and reproducible notebooks or scripts
+
+**Exit checkpoint:** Clean a small dataset, explain its basic statistics and use NumPy operations with known expected outputs.
+
+### B — Machine learning and neural networks
+
+- [ ] Supervised vs unsupervised learning; baselines and feature preparation
+- [ ] Train/validation/test splits, leakage, overfitting and appropriate evaluation metrics
+- [ ] Fit and evaluate a small scikit-learn model
+- [ ] PyTorch tensors, gradients, loss, optimization and a simple training loop
+- [ ] Compare a trained model against a baseline and explain its limitations
+
+**Exit checkpoint:** Train a small model on a permitted dataset, evaluate it on held-out data and document results without inflated accuracy claims.
+
+### C — LLM applications and AI agents
+
+- [ ] Model APIs, tokens, structured outputs, tool calling and validation
+- [ ] Embeddings, similarity search, vector stores and retrieval-augmented generation (RAG)
+- [ ] AI agents, tool permissions, MCP basics and reliable human handoff
+- [ ] Prompt injection awareness, privacy, hallucination checks, evaluation datasets and costs
+
+**Exit checkpoint:** Build a tested application using an LLM and RAG with traceable sources and honest fallback behavior.
+
+### D — Training, deployment and AI portfolio
+
+- [ ] Choose between prompting, RAG, fine-tuning and training a small model
+- [ ] Fine-tune or train a small model only when the data and compute budget justify it
+- [ ] Package model inference behind a FastAPI endpoint and test error handling
+- [ ] Measure latency, resource use, evaluation quality and reliability; document limitations and deployment steps
+
+**Exit checkpoint:** Deploy and explain an end-to-end AI project with reproducible tests and a documented baseline.
 
 ## Adaptive review rules
 
