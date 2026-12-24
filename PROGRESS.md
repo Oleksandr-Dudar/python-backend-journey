@@ -6,8 +6,8 @@ This file is the current snapshot of the Python Backend learning journey. It is 
 
 - **Current block:** 03 — Functions and Modules
 - **Previous block:** 02 — Python Collections (completed)
-- **Completed practical exercises:** 24
-- **Next topic:** Return values
+- **Completed practical exercises:** 25
+- **Next topic:** Local and global scope
 
 ## Completed blocks
 
@@ -109,12 +109,18 @@ The learner completed all four parts and explained the reason for each structure
 
 The learner defined `show_menu()` with `def`, used three indented print statements and called the function twice. All requirements pass static review; no runtime test was claimed. The adaptive warm-up was passed with guided practice (five of five recall questions correct).
 
-## Latest completed exercise
+## Parameters and arguments checkpoint
 
 **Exercise 24 — Player Profile**
 
 The learner defined two parameters correctly, then corrected the function calls after an explanation of positional arguments. The final submitted code was executed on the learner's PC and printed both player profiles with the correct levels. Counted as completed with guidance.
 
+## Latest completed exercise
+
+**Exercise 25 — Game Shop Total**
+
+The learner independently wrote `calculate_total(price, quantity)` following the return-value example, returned the product, assigned the results outside the function, and printed them. Actual Python execution on the PC produced 360 and 350. All requirements met.
+
 ## Next checkpoint
 
-Continue Block 03 with return values. Distinguish `print()` from `return` and store a function result in a variable.
+Continue Block 03 with scope, focusing on local variables and returned results.

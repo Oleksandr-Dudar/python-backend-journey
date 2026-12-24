@@ -148,4 +148,5 @@ Block 02 — Python Collections is completed. The learner practiced all four col
 - Adaptive refresher: five of five concept questions correct; completed an unnumbered filtering and summing exercise after an analogous example and a hint for the total. Explained why the sum is calculated after collecting values. Numbered exercise count unaffected by the refresher.
 - Exercise 23 — Game Server Menu: defined a reusable function with `def` and invoked it twice. Met all requirements in static review after the introductory example.
 - Exercise 24 — Player Profile: initially tried treating parameter names as callable functions; after feedback, passed arguments directly in the correct order. Python execution on the learner's PC succeeded and printed both expected profiles. Completed with guidance.
-- Next: return values.
+- Exercise 25 — Game Shop Total: returned the calculated product from the function, stored the result, and displayed it outside the function. Actual PC execution produced the expected 360 and 350. No correction needed.
+- Next: local scope.

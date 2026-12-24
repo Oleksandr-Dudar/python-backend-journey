@@ -92,7 +92,7 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 
 - [x] Define and call functions
 - [x] Parameters and arguments
-- [ ] Return values
+- [x] Return values
 - [ ] Scope
 - [ ] Imports and modules
 - [ ] Standard library basics
