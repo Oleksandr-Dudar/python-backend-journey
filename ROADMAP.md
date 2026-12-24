@@ -71,24 +71,24 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 
 ### Adaptive review before Block 03
 
-**Status:** Pending — targeted refresher after the first two blocks, before starting functions. Completed blocks and recorded exercises remain unchanged.
+**Status:** Completed — 24 December 2026. Five of five concept questions correct; the learner completed the unnumbered even-level filtering and summing exercise with an analogous example and a hint for the sum, then explained why the sum is calculated after the list is populated. Completed numbered exercises remain 22.
 
 **Review previously covered concepts:**
 
-- [ ] `range(start, stop)`: the stop value is excluded; predict and trace short loops.
-- [ ] `set` versus `tuple`: remove duplicate list values with `list(set(values))` when order is not important.
-- [ ] Dictionaries: update an existing key using `data["key"] = value`; distinguish assignment (`=`) from comparison (`==`).
+- [x] `range(start, stop)`: the stop value is excluded; predict and trace short loops.
+- [x] `set` versus `tuple`: remove duplicate list values with `list(set(values))` when order is not important.
+- [x] Dictionaries: update an existing key using `data["key"] = value`; distinguish assignment (`=`) from comparison (`==`).
 
 **New material (not previously taught):**
 
-- [ ] Floor division (`//`) and remainder (`%`), starting with simple positive integer examples and comparing them with regular division (`/`).
-- [ ] Use remainder to check whether an integer is even or odd; filter and sum even numbers in a list.
+- [x] Floor division (`//`) and remainder (`%`), starting with simple positive integer examples and comparing them with regular division (`/`).
+- [x] Use remainder to check whether an integer is even or odd; filter and sum even numbers in a list.
 
-**Practice checkpoint:** Solve a short set of fresh exercises without hints, explain the output of each, and write one small program that combines a loop, a condition and a collection. Move to Block 03 once the refresher and new material are understood.
+**Practice checkpoint:** Passed with guided practice. Independently answered the five concept questions; applied the filter and count after a worked example and completed the sum using `sum()` after a hint. Continue to Block 03. Revisit accumulator patterns in later exercises.
 
 ## Block 03 — Functions and Modules
 
-**Status:** Next
+**Status:** In progress
 
 - [ ] Define and call functions
 - [ ] Parameters and arguments
