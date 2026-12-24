@@ -7,7 +7,7 @@ This file is the current snapshot of the Python Backend learning journey. It is 
 - **Current block:** 03 — Functions and Modules
 - **Previous block:** 02 — Python Collections (completed)
 - **Completed practical exercises:** 26
-- **Next topic:** Scope understanding checkpoint; then imports and modules
+- **Next topic:** Brief `return` review, then imports and modules
 
 ## Completed blocks
 
@@ -125,8 +125,8 @@ The learner independently wrote `calculate_total(price, quantity)` following the
 
 **Exercise 26 — Player Wallet**
 
-After a detailed explanation of local variables versus returned values, the learner wrote two functions with separate local `result` variables and reassigned the returned values to `balance` outside each function. Actual PC execution printed `Balance: 350`. All requirements fulfilled with guided explanation; a short understanding checkpoint remains before imports.
+After a detailed explanation of local variables versus returned values, the learner wrote two functions with separate local `result` variables and reassigned the returned values to `balance` outside each function. Actual PC execution printed `Balance: 350`. All requirements fulfilled with guided explanation. After correcting an initial misconception, the learner correctly identified that assigning the returned value to a new variable leaves the original balance unchanged (500 and 600).
 
 ## Next checkpoint
 
-Confirm why the returned value must be assigned if it should update `balance`, then continue to imports and modules.
+Next session: briefly reinforce saving return values, then begin imports and modules. The learner ended today's session due to fatigue.

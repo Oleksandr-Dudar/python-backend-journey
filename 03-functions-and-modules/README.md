@@ -14,4 +14,4 @@
 
 ## Next topic
 
-Scope understanding checkpoint, then imports and modules.
+Brief review of assignments and returned values, then imports and modules. Scope checkpoint passed after correction and explanation.

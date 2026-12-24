@@ -9,7 +9,7 @@ Each exercise is written while learning a topic, reviewed, and added after it wo
 - **Current block:** 03 — Functions and Modules
 - **Completed practical exercises:** 26
 - **Completed blocks:** 01 — Python Fundamentals; 02 — Python Collections
-- **Current focus:** Functions — scope checkpoint
+- **Current focus:** Functions — imports and modules
 - **Environment:** Python 3.13, Git, Visual Studio Code, Windows 11
 
 See [PROGRESS.md](PROGRESS.md) for the current learning status and [ROADMAP.md](ROADMAP.md) for the adaptive study plan.
