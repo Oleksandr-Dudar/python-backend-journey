@@ -139,3 +139,12 @@ Block 02 — Python Collections is completed. The learner practiced all four col
 ### Next session
 
 - Block 03 — Functions and Modules
+
+
+## Session 03 — Functions and Modules (24 December 2026)
+
+**Status:** In progress
+
+- Adaptive refresher: five of five concept questions correct; completed an unnumbered filtering and summing exercise after an analogous example and a hint for the total. Explained why the sum is calculated after collecting values. Numbered exercise count unaffected by the refresher.
+- Exercise 23 — Game Server Menu: defined a reusable function with `def` and invoked it twice. Met all requirements in static review after the introductory example.
+- Next: parameters and arguments.

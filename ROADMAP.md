@@ -90,7 +90,7 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 
 **Status:** In progress
 
-- [ ] Define and call functions
+- [x] Define and call functions
 - [ ] Parameters and arguments
 - [ ] Return values
 - [ ] Scope

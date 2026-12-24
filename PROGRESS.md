@@ -6,8 +6,8 @@ This file is the current snapshot of the Python Backend learning journey. It is 
 
 - **Current block:** 03 — Functions and Modules
 - **Previous block:** 02 — Python Collections (completed)
-- **Completed practical exercises:** 22
-- **Next topic:** Defining and calling functions
+- **Completed practical exercises:** 23
+- **Next topic:** Parameters and arguments
 
 ## Completed blocks
 
@@ -91,7 +91,7 @@ A block is not considered complete merely because examples have been copied. The
 
 The amount of extra practice is adjusted to demonstrated understanding. Strong results lead to harder tasks; recurring mistakes lead to focused reinforcement.
 
-## Latest completed exercise
+## Previous block’s final exercise
 
 **Exercise 22 — Collections Final**
 
@@ -103,6 +103,12 @@ Completed a single program combining:
 
 The learner completed all four parts and explained the reason for each structure.
 
+## Latest completed exercise
+
+**Exercise 23 — Game Server Menu**
+
+The learner defined `show_menu()` with `def`, used three indented print statements and called the function twice. All requirements pass static review; no runtime test was claimed. The adaptive warm-up was passed with guided practice (five of five recall questions correct).
+
 ## Next checkpoint
 
-Begin Block 03 — Functions and Modules with defining and calling functions, then parameters and return values.
+Continue Block 03 — Functions and Modules with parameters and arguments, then return values.

@@ -7,9 +7,9 @@ Each exercise is written while learning a topic, reviewed, and added after it wo
 ## Current status
 
 - **Current block:** 03 — Functions and Modules
-- **Completed practical exercises:** 22
+- **Completed practical exercises:** 23
 - **Completed blocks:** 01 — Python Fundamentals; 02 — Python Collections
-- **Current focus:** Functions, parameters, and return values
+- **Current focus:** Functions — parameters and arguments
 - **Environment:** Python 3.13, Git, Visual Studio Code, Windows 11
 
 See [PROGRESS.md](PROGRESS.md) for the current learning status and [ROADMAP.md](ROADMAP.md) for the adaptive study plan.
@@ -44,6 +44,9 @@ python-backend-journey/
 │   ├── 20_account_manager.py
 │   ├── 21_game_server_config.py
 │   └── 22_collections_final.py
+├── 03-functions-and-modules/
+│   ├── README.md
+│   └── 23_game_server_menu.py
 ├── .gitignore
 ├── LEARNING_LOG.md
 ├── PROGRESS.md
@@ -58,7 +61,7 @@ python-backend-journey/
 |---|---|---|
 | [01 — Python Fundamentals](01-python-fundamentals/README.md) | Variables, types, input/output, conditions, loops | Completed |
 | [02 — Python Collections](02-python-collections/README.md) | Lists, tuples, sets, dictionaries | Completed |
-| 03 — Functions and Modules | Functions, parameters, return values, imports | In progress |
+| [03 — Functions and Modules](03-functions-and-modules/README.md) | Functions, parameters, return values, imports | In progress |
 | 04 — Files and Errors | File handling, exceptions, validation | Planned |
 | 05 — Object-Oriented Programming | Classes, objects, methods, composition | Planned |
 | 06 — Developer Workflow | Virtual environments, packages, testing, type hints, Linux, Git, algorithms | Planned |
