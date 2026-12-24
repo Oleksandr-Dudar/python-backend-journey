@@ -149,4 +149,5 @@ Block 02 — Python Collections is completed. The learner practiced all four col
 - Exercise 23 — Game Server Menu: defined a reusable function with `def` and invoked it twice. Met all requirements in static review after the introductory example.
 - Exercise 24 — Player Profile: initially tried treating parameter names as callable functions; after feedback, passed arguments directly in the correct order. Python execution on the learner's PC succeeded and printed both expected profiles. Completed with guidance.
 - Exercise 25 — Game Shop Total: returned the calculated product from the function, stored the result, and displayed it outside the function. Actual PC execution produced the expected 360 and 350. No correction needed.
-- Next: local scope.
+- Exercise 26 — Player Wallet: completed after the explanation of the difference between a local variable and the value returned by a function. Used two local `result` variables, returned their values and reassigned `balance` twice. Actual PC execution returned the expected final balance 350. Completed with guidance.
+- Next: short scope checkpoint, then imports and modules.

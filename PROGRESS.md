@@ -6,8 +6,8 @@ This file is the current snapshot of the Python Backend learning journey. It is 
 
 - **Current block:** 03 — Functions and Modules
 - **Previous block:** 02 — Python Collections (completed)
-- **Completed practical exercises:** 25
-- **Next topic:** Local and global scope
+- **Completed practical exercises:** 26
+- **Next topic:** Scope understanding checkpoint; then imports and modules
 
 ## Completed blocks
 
@@ -115,12 +115,18 @@ The learner defined `show_menu()` with `def`, used three indented print statemen
 
 The learner defined two parameters correctly, then corrected the function calls after an explanation of positional arguments. The final submitted code was executed on the learner's PC and printed both player profiles with the correct levels. Counted as completed with guidance.
 
-## Latest completed exercise
+## Return values checkpoint
 
 **Exercise 25 — Game Shop Total**
 
 The learner independently wrote `calculate_total(price, quantity)` following the return-value example, returned the product, assigned the results outside the function, and printed them. Actual Python execution on the PC produced 360 and 350. All requirements met.
 
+## Latest completed exercise
+
+**Exercise 26 — Player Wallet**
+
+After a detailed explanation of local variables versus returned values, the learner wrote two functions with separate local `result` variables and reassigned the returned values to `balance` outside each function. Actual PC execution printed `Balance: 350`. All requirements fulfilled with guided explanation; a short understanding checkpoint remains before imports.
+
 ## Next checkpoint
 
-Continue Block 03 with scope, focusing on local variables and returned results.
+Confirm why the returned value must be assigned if it should update `balance`, then continue to imports and modules.

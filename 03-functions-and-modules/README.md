@@ -10,6 +10,8 @@
 
 - [25 — Game Shop Total](25_game_shop_total.py): calculate a product, return it, assign and print the results outside the function. Completed without additional hints; actual Python execution matched both expected outputs.
 
+- [26 — Player Wallet](26_player_wallet.py): keep the `result` variable local in both functions and assign each returned value to the outer balance. Completed after an explanation of `return`; actual output 350.
+
 ## Next topic
 
-Local scope.
+Scope understanding checkpoint, then imports and modules.
