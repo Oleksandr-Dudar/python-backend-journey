@@ -69,6 +69,23 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 
 **Exit checkpoint:** Passed. The learner independently selected and used the appropriate collection types in a mixed program that read, updated, searched, and processed data.
 
+### Adaptive review before Block 03
+
+**Status:** Pending — targeted refresher after the first two blocks, before starting functions. Completed blocks and recorded exercises remain unchanged.
+
+**Review previously covered concepts:**
+
+- [ ] `range(start, stop)`: the stop value is excluded; predict and trace short loops.
+- [ ] `set` versus `tuple`: remove duplicate list values with `list(set(values))` when order is not important.
+- [ ] Dictionaries: update an existing key using `data["key"] = value`; distinguish assignment (`=`) from comparison (`==`).
+
+**New material (not previously taught):**
+
+- [ ] Floor division (`//`) and remainder (`%`), starting with simple positive integer examples and comparing them with regular division (`/`).
+- [ ] Use remainder to check whether an integer is even or odd; filter and sum even numbers in a list.
+
+**Practice checkpoint:** Solve a short set of fresh exercises without hints, explain the output of each, and write one small program that combines a loop, a condition and a collection. Move to Block 03 once the refresher and new material are understood.
+
 ## Block 03 — Functions and Modules
 
 **Status:** Next
