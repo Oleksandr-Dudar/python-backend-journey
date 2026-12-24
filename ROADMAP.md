@@ -91,7 +91,7 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 **Status:** In progress
 
 - [x] Define and call functions
-- [ ] Parameters and arguments
+- [x] Parameters and arguments
 - [ ] Return values
 - [ ] Scope
 - [ ] Imports and modules

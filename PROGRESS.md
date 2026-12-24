@@ -6,8 +6,8 @@ This file is the current snapshot of the Python Backend learning journey. It is 
 
 - **Current block:** 03 — Functions and Modules
 - **Previous block:** 02 — Python Collections (completed)
-- **Completed practical exercises:** 23
-- **Next topic:** Parameters and arguments
+- **Completed practical exercises:** 24
+- **Next topic:** Return values
 
 ## Completed blocks
 
@@ -103,12 +103,18 @@ Completed a single program combining:
 
 The learner completed all four parts and explained the reason for each structure.
 
-## Latest completed exercise
+## Function definition checkpoint
 
 **Exercise 23 — Game Server Menu**
 
 The learner defined `show_menu()` with `def`, used three indented print statements and called the function twice. All requirements pass static review; no runtime test was claimed. The adaptive warm-up was passed with guided practice (five of five recall questions correct).
 
+## Latest completed exercise
+
+**Exercise 24 — Player Profile**
+
+The learner defined two parameters correctly, then corrected the function calls after an explanation of positional arguments. The final submitted code was executed on the learner's PC and printed both player profiles with the correct levels. Counted as completed with guidance.
+
 ## Next checkpoint
 
-Continue Block 03 — Functions and Modules with parameters and arguments, then return values.
+Continue Block 03 with return values. Distinguish `print()` from `return` and store a function result in a variable.
