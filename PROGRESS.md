@@ -6,8 +6,8 @@ This file is the current snapshot of the Python Backend learning journey. It is 
 
 - **Current block:** 03 — Functions and Modules
 - **Previous block:** 02 — Python Collections (completed)
-- **Completed practical exercises:** 26
-- **Next topic:** Brief `return` review, then imports and modules
+- **Completed practical exercises:** 27
+- **Next topic:** Standard library basics
 
 ## Completed blocks
 
@@ -121,12 +121,18 @@ The learner defined two parameters correctly, then corrected the function calls 
 
 The learner independently wrote `calculate_total(price, quantity)` following the return-value example, returned the product, assigned the results outside the function, and printed them. Actual Python execution on the PC produced 360 and 350. All requirements met.
 
-## Latest completed exercise
+## Scope checkpoint
 
 **Exercise 26 — Player Wallet**
 
 After a detailed explanation of local variables versus returned values, the learner wrote two functions with separate local `result` variables and reassigned the returned values to `balance` outside each function. Actual PC execution printed `Balance: 350`. All requirements fulfilled with guided explanation. After correcting an initial misconception, the learner correctly identified that assigning the returned value to a new variable leaves the original balance unchanged (500 and 600).
 
+## Latest completed exercise
+
+**Exercise 27 — Wallet Modules (27 December 2026)**
+
+The learner created `wallet.py` with two returning functions and independently imported them into `main.py`, converted console input to an integer, and reassigned both returned values. Actual Python 3.13.3 execution on the learner's PC passed with inputs 500, 1000, and 150 (outputs 350, 850, and 0); both individual function assertions also passed. All requirements met without additional hints.
+
 ## Next checkpoint
 
-Next session: briefly reinforce saving return values, then begin imports and modules. The learner ended today's session due to fatigue.
+Standard library basics: use a built-in module, then practice combining modules and reusable functions before the block final.

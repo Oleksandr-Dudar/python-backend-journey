@@ -12,6 +12,8 @@
 
 - [26 — Player Wallet](26_player_wallet.py): keep the `result` variable local in both functions and assign each returned value to the outer balance. Completed after an explanation of `return`; actual output 350.
 
+- [27 — Wallet Modules](27_wallet_modules/main.py): split reusable functions into `wallet.py`, import them in `main.py`, accept integer input and capture return values. Runtime checks passed: 350, 850, and 0; individual function assertions passed.
+
 ## Next topic
 
-Brief review of assignments and returned values, then imports and modules. Scope checkpoint passed after correction and explanation.
+Standard library basics, followed by the block final.

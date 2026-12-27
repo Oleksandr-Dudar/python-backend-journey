@@ -94,7 +94,7 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 - [x] Parameters and arguments
 - [x] Return values
 - [x] Scope
-- [ ] Imports and modules
+- [x] Imports and modules
 - [ ] Standard library basics
 - [ ] Break problems into functions; test edge cases and use readable names
 

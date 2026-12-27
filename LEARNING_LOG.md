@@ -152,3 +152,8 @@ Block 02 — Python Collections is completed. The learner practiced all four col
 - Exercise 26 — Player Wallet: completed after the explanation of the difference between a local variable and the value returned by a function. Used two local `result` variables, returned their values and reassigned `balance` twice. Actual PC execution returned the expected final balance 350. Completed with guidance.
 - Scope checkpoint: initially predicted that calling a function without assigning its return value would change the outer balance. After explanation, correctly predicted `500 600` when the returned value is stored in `new_balance` instead. Completed with guidance; revisit briefly next session.
 - Session ended at the learner's request due to fatigue. Completed exercises 23–26, total 26, and the unnumbered review. Next: imports and modules.
+
+
+## Session 03 continued — Modules (27 December 2026)
+
+- Exercise 27 — Wallet Modules: independently split the wallet functions into a separate module, imported them, accepted integer input and assigned the return values. PC runtime checks passed (500→350, 1000→850, 150→0), plus both function assertions. All requirements met. Total: 27. Next: standard library basics.
