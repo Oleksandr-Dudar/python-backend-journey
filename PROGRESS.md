@@ -6,8 +6,8 @@ This file is the current snapshot of the Python Backend learning journey. It is 
 
 - **Current block:** 03 — Functions and Modules
 - **Previous block:** 02 — Python Collections (completed)
-- **Completed practical exercises:** 27
-- **Next topic:** Standard library basics
+- **Completed practical exercises:** 28
+- **Next topic:** Refactor a longer program into reusable functions
 
 ## Completed blocks
 
@@ -127,12 +127,18 @@ The learner independently wrote `calculate_total(price, quantity)` following the
 
 After a detailed explanation of local variables versus returned values, the learner wrote two functions with separate local `result` variables and reassigned the returned values to `balance` outside each function. Actual PC execution printed `Balance: 350`. All requirements fulfilled with guided explanation. After correcting an initial misconception, the learner correctly identified that assigning the returned value to a new variable leaves the original balance unchanged (500 and 600).
 
-## Latest completed exercise
+## Modules checkpoint
 
 **Exercise 27 — Wallet Modules (27 December 2026)**
 
 The learner created `wallet.py` with two returning functions and independently imported them into `main.py`, converted console input to an integer, and reassigned both returned values. Actual Python 3.13.3 execution on the learner's PC passed with inputs 500, 1000, and 150 (outputs 350, 850, and 0); both individual function assertions also passed. All requirements met without additional hints.
 
+## Latest completed exercise
+
+**Exercise 28 — Guess the Number (27 December 2026)**
+
+The learner used `random.randint(1, 10)` once before the `while True` loop in a function. After a syntax reminder and feedback about counting the successful attempt and using `break`, they corrected both issues. Actual PC execution with controlled random values 5, 1, and 10 produced correct hints, victory and attempt counts 3, 1, and 2. All three scenarios passed; random generation occurred once per game. Completed with guidance.
+
 ## Next checkpoint
 
-Standard library basics: use a built-in module, then practice combining modules and reusable functions before the block final.
+Refactor a longer program into smaller reusable functions; test normal and boundary cases before the Block 03 final.

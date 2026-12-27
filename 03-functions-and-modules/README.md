@@ -14,6 +14,8 @@
 
 - [27 — Wallet Modules](27_wallet_modules/main.py): split reusable functions into `wallet.py`, import them in `main.py`, accept integer input and capture return values. Runtime checks passed: 350, 850, and 0; individual function assertions passed.
 
+- [28 — Guess the Number](28_guess_the_number.py): use `random.randint()`, an indefinite loop, conditional hints and an attempt counter. Passed three runtime cases after guidance on the loop and `break`.
+
 ## Next topic
 
-Standard library basics, followed by the block final.
+Refactor a longer program into reusable functions, test normal and boundary cases, then the block final.

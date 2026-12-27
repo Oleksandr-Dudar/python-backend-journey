@@ -95,7 +95,7 @@ The roadmap is a living plan. Topics can be reordered, expanded, or revisited ba
 - [x] Return values
 - [x] Scope
 - [x] Imports and modules
-- [ ] Standard library basics
+- [x] Standard library basics
 - [ ] Break problems into functions; test edge cases and use readable names
 
 **Exit checkpoint:** Refactor a longer console program into small reusable functions.

@@ -7,9 +7,9 @@ Each exercise is written while learning a topic, reviewed, and added after it wo
 ## Current status
 
 - **Current block:** 03 — Functions and Modules
-- **Completed practical exercises:** 27
+- **Completed practical exercises:** 28
 - **Completed blocks:** 01 — Python Fundamentals; 02 — Python Collections
-- **Current focus:** Functions — standard library basics
+- **Current focus:** Functions — reusable functions and final checkpoint
 - **Environment:** Python 3.13, Git, Visual Studio Code, Windows 11
 
 See [PROGRESS.md](PROGRESS.md) for the current learning status and [ROADMAP.md](ROADMAP.md) for the adaptive study plan.
@@ -50,7 +50,8 @@ python-backend-journey/
 │   ├── 24_player_profile.py
 │   ├── 25_game_shop_total.py
 │   ├── 26_player_wallet.py
-│   └── 27_wallet_modules/
+│   ├── 27_wallet_modules/
+│   └── 28_guess_the_number.py
 ├── .gitignore
 ├── LEARNING_LOG.md
 ├── PROGRESS.md

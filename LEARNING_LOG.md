@@ -157,3 +157,5 @@ Block 02 — Python Collections is completed. The learner practiced all four col
 ## Session 03 continued — Modules (27 December 2026)
 
 - Exercise 27 — Wallet Modules: independently split the wallet functions into a separate module, imported them, accepted integer input and assigned the return values. PC runtime checks passed (500→350, 1000→850, 150→0), plus both function assertions. All requirements met. Total: 27. Next: standard library basics.
+
+- Exercise 28 — Guess the Number: used the standard-library `random` module in a game function. Needed a reminder about `while True`, counting the successful attempt, and `break`; independently corrected those issues. Three actual runtime scenarios (3, 1, and 2 guesses) passed. Total 28. Next: refactor into reusable functions and Block 03 final.
